@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Pages on The Programming Corner</title>
+    <link>http://localhost:33523/pages/</link>
+    <description>Recent content in Pages on The Programming Corner</description>
+    <generator>Hugo</generator>
+    <language>en-GB</language>
+    <lastBuildDate>Fri, 24 Jun 2022 06:47:38 +0000</lastBuildDate>
+    <atom:link href="http://localhost:33523/pages/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Cards Scan Prototype Terms &amp; Conditions</title>
+      <link>http://localhost:33523/my-apps/cards-scan-prototype/cards-scan-prototype-terms-conditions/</link>
+      <pubDate>Fri, 24 Jun 2022 06:47:38 +0000</pubDate>
+       <guid isPermaLink="false">http://srodrigo.me/?page_id=549</guid> 
+      <description>&lt;p&gt;&lt;strong&gt;Terms &amp;amp; Conditions&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;By downloading or using the app, these terms will automatically apply to you – you should make sure therefore that you read them carefully before using the app. You’re not allowed to copy or modify the app, any part of the app, or our trademarks in any way. You’re not allowed to attempt to extract the source code of the app, and you also shouldn’t try to translate the app into other languages or make derivative versions. The app itself, and all the trademarks, copyright, database rights, and other intellectual property rights related to it, still belong to Sergio Rodrigo Royo.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Cards Scan Prototype Privacy Policy</title>
+      <link>http://localhost:33523/my-apps/cards-scan-prototype/cards-scan-prototype-privacy-policy/</link>
+      <pubDate>Fri, 24 Jun 2022 06:37:37 +0000</pubDate>
+       <guid isPermaLink="false">http://srodrigo.me/?page_id=544</guid> 
+      <description>&lt;p&gt;&lt;strong&gt;Privacy Policy&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Sergio Rodrigo Royo built the Cards Scan Prototype app as a Free app. This SERVICE is provided by Sergio Rodrigo Royo at no cost and is intended for use as is.&lt;/p&gt;
+&lt;p&gt;This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.&lt;/p&gt;
+&lt;p&gt;If you choose to use my Service, then you agree to the collection and use of information in relation to this policy. The Personal Information that I collect is used for providing and improving the Service. I will not use or share your information with anyone except as described in this Privacy Policy.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Mazes &amp; Stars Terms &amp; Conditions</title>
+      <link>http://localhost:33523/my-games/mazes-and-stars/terms-and-conditions/</link>
+      <pubDate>Mon, 08 Apr 2019 09:48:25 +0000</pubDate>
+       <guid isPermaLink="false">http://srodrigo.me/?page_id=403</guid> 
+      <description>&lt;p&gt;By downloading or using the app, these terms will automatically apply to you – you should make sure therefore that you read them carefully before using the app. You’re not allowed to copy, or modify the app, any part of the app, or our trademarks in any way. You’re not allowed to attempt to extract the source code of the app, and you also shouldn’t try to translate the app into other languages, or make derivative versions. The app itself, and all the trade marks, copyright, database rights and other intellectual property rights related to it, still belong to Sergio Rodrigo Royo.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Mazes &amp; Stars Privacy Policy</title>
+      <link>http://localhost:33523/my-games/mazes-and-stars/privacy-policy/</link>
+      <pubDate>Mon, 08 Apr 2019 09:08:41 +0000</pubDate>
+       <guid isPermaLink="false">http://srodrigo.me/?page_id=377</guid> 
+      <description>&lt;p&gt;&lt;strong&gt;Privacy Policy&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Sergio Rodrigo Royo built the Cards Scan Prototype app as a Free app. This SERVICE is provided by Sergio Rodrigo Royo at no cost and is intended for use as is.&lt;/p&gt;
+&lt;p&gt;This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.&lt;/p&gt;
+&lt;p&gt;If you choose to use my Service, then you agree to the collection and use of information in relation to this policy. The Personal Information that I collect is used for providing and improving the Service. I will not use or share your information with anyone except as described in this Privacy Policy.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Home</title>
+      <link>http://localhost:33523/home/</link>
+      <pubDate>Sat, 13 Jun 2015 13:20:58 +0000</pubDate>
+       <guid isPermaLink="false">http://srodrigo.me/?page_id=103</guid> 
+      <description></description>
+    </item>
+    <item>
+      <title>About me</title>
+      <link>http://localhost:33523/about-me/</link>
+      <pubDate>Sat, 13 Jun 2015 12:29:41 +0000</pubDate>
+       <guid isPermaLink="false">http://srodrigo.me/?page_id=79</guid> 
+      <description>&lt;p&gt;I&amp;rsquo;m a software developer from Valencia (Spain). I&amp;rsquo;m specialized in JVM languages, but I pick up quickly anything (such as NodeJS or Python) I need for the current project/s. And, overall, I love programming, regardless of the language or technologies used.&lt;/p&gt;
+&lt;p&gt;I work at &lt;a href=&#34;http://codurance.com&#34;&gt;Codurance&lt;/a&gt; as a Software Craftsman, where I enjoy being part of a team of &lt;a href=&#34;http://codurance.com/aboutus/ourteam/&#34;&gt;excellent developers&lt;/a&gt; who truly care about what they do, and learn new technologies quite often, helping me become a true generalizing specialist instead of being limited to just one technology. This makes a huge difference as a developer.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

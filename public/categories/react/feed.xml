@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>React on The Programming Corner</title>
+    <link>http://localhost:33523/categories/react/</link>
+    <description>Recent content in React on The Programming Corner</description>
+    <generator>Hugo</generator>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 11 Jan 2022 15:00:56 +0000</lastBuildDate>
+    <atom:link href="http://localhost:33523/categories/react/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Building a React walking skeleton: Introduction</title>
+      <link>http://localhost:33523/building-a-react-walking-skeleton-introduction/</link>
+      <pubDate>Tue, 11 Jan 2022 15:00:56 +0000</pubDate>
+       <guid isPermaLink="false">http://srodrigo.me/?p=529</guid> 
+      <description>&lt;p&gt;Front-end development has evolved in the last few years, and has become a complex beast on its own. This series of blog posts will take us through the process of building a React walking skeleton from scratch for client-side applications.&lt;/p&gt;
+&lt;p&gt;We will outline, and maybe implement, a small React application that will serve us as a playground. The scope will be small enough to set up all the pieces of the system without getting lost into the details of developing complex features. One important aspect will be &lt;a href=&#34;https://en.wikipedia.org/wiki/CI/CD&#34;&gt;CI/CD&lt;/a&gt;, a common development practice these days, even for front-end applications.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en" dir="auto" data-theme="auto">
+
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=33523&amp;path=livereload" data-no-instant defer></script><meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="robots" content="noindex, nofollow">
+<title>Choosing my game development tech | The Programming Corner</title>
+<meta name="keywords" content="gamedev">
+<meta name="description" content="Introduction
+As I went full-time into game development recently, I started having a more serious look into game development tools. I already spent some time at the beginning of the year, and tried game engines such as Unity or Godot, and frameworks such as love2d. But now that I’m going all in, I needed to do a proper research to decide what tool suits me better.
+Requirements
+Before studying the tools available, I had to make sure I had a clear idea about what my requirements are. This is not a easy task, as you cool potentially need anything, depending on the next game you are going to make. I’m going to focus on 2D games, as I like them more than 3D ones, and are also easier to make (which is appreciated when you work solo or in a small team). Given this, I tried to constraint myself to the following:">
+<meta name="author" content="srodrigo">
+<link rel="canonical" href="http://localhost:33523/choosing-my-game-development-tech/">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.4c9741be0343600f14d5886dc8c02495dd964671dd5db66c61c36d0d56fcb253.css" integrity="sha256-TJdBvgNDYA8U1YhtyMAkld2WRnHdXbZsYcNtDVb8slM=" rel="preload stylesheet" as="style">
+<link rel="icon" href="http://localhost:33523/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="http://localhost:33523/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="http://localhost:33523/favicon-32x32.png">
+<link rel="apple-touch-icon" href="http://localhost:33523/apple-touch-icon.png">
+<link rel="mask-icon" href="http://localhost:33523/safari-pinned-tab.svg">
+<meta name="theme-color" content="#2e2e33">
+<meta name="msapplication-TileColor" content="#2e2e33">
+<link rel="alternate" hreflang="en" href="http://localhost:33523/choosing-my-game-development-tech/">
+<noscript>
+    <style>
+        #theme-toggle,
+        .top-link {
+            display: none;
+        }
+
+    </style>
+    <style>
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --theme: rgb(29, 30, 32);
+                --entry: rgb(46, 46, 51);
+                --primary: rgb(218, 218, 219);
+                --secondary: rgb(155, 156, 157);
+                --tertiary: rgb(65, 66, 68);
+                --content: rgb(196, 196, 197);
+                --code-block-bg: rgb(46, 46, 51);
+                --code-bg: rgb(55, 56, 62);
+                --border: rgb(51, 51, 51);
+                color-scheme: dark;
+            }
+
+            .list {
+                background: var(--theme);
+            }
+
+            .toc {
+                background: var(--entry);
+            }
+        }
+
+        @media (prefers-color-scheme: light) {
+            .list::-webkit-scrollbar-thumb {
+                border-color: var(--code-bg);
+            }
+        }
+
+    </style>
+</noscript>
+<script>
+    if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.querySelector("html").dataset.theme = 'dark';
+    } else {
+        document.querySelector("html").dataset.theme = 'light';
+    }
+
+</script><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend&display=swap" rel="stylesheet">
+
+</head>
+<body id="top">
+    <header class="header">
+    <nav class="nav">
+        <div class="logo">
+            <a href="http://localhost:33523/" accesskey="h" title="The Programming Corner (Alt + H)">The Programming Corner</a>
+            <div class="logo-switches">
+            </div>
+        </div>
+        <ul id="menu">
+        </ul>
+    </nav>
+</header>
+<main class="main">
+
+<article class="post-single">
+  <header class="post-header">
+    <div class="breadcrumbs"><a href="http://localhost:33523/">Home</a>&nbsp;»&nbsp;<a href="http://localhost:33523/posts/">Posts</a></div>
+    <h1 class="post-title entry-hint-parent">
+      Choosing my game development tech
+    </h1>
+    <div class="post-meta"><span title='2019-01-11 13:00:32 +0000 GMT'>January 11, 2019</span>&nbsp;·&nbsp;<span>15 min</span>&nbsp;·&nbsp;<span>srodrigo</span>
+
+</div>
+  </header> 
+  <div class="post-content"><h2 id="introduction">Introduction<a hidden class="anchor" aria-hidden="true" href="#introduction">#</a></h2>
+<p>As I went <a href="/getting-into-game-development/">full-time into game development recently</a>, I started having a more serious look into game development tools. I already spent some time at the beginning of the year, and tried game engines such as Unity or Godot, and frameworks such as love2d. But now that I’m going all in, I needed to do a proper research to decide what tool suits me better.</p>
+<h2 id="requirements">Requirements<a hidden class="anchor" aria-hidden="true" href="#requirements">#</a></h2>
+<p>Before studying the tools available, I had to make sure I had a clear idea about what my requirements are. This is not a easy task, as you cool potentially need anything, depending on the next game you are going to make. I’m going to focus on 2D games, as I like them more than 3D ones, and are also easier to make (which is appreciated when you work solo or in a small team). Given this, I tried to constraint myself to the following:</p>
+<h3 id="must-haves">Must have’s<a hidden class="anchor" aria-hidden="true" href="#must-haves">#</a></h3>
+<p><strong>Reasonable development speed</strong> As a -probably- solo developer, I need a tool set that makes me reasonably productive. I could theoretically spend enough time without making money, as long as I live frugally, but it’s better to think about game development as a business, not just a passion. I could be doing other things (web, mobile, or backend development), which means that the opportunity cost is high, so making some money soon will be important. <strong>Potential support for any platform</strong> I believe this is very important for indie devs (not even just game devs, but any kind of independent developers). If you can diversify by porting your games (or products/services) to multiple platforms, you have more chances of surviving.</p>
+<h3 id="nice-to-haves">Nice to have’s<a hidden class="anchor" aria-hidden="true" href="#nice-to-haves">#</a></h3>
+<p><strong>Flexibility</strong> Being a software developer, I would like to have some control over the way I code my game. This means that, the less intrusive the tool is, the better. <strong>Low initial investment</strong> Having a tool that doesn’t require a lot of up-front time to learn is ideal, as being a solo developer means that you are short on time. <strong>Performance</strong> No one wants their games to run at 20 FPS, right? <strong>Access to low-level</strong> Even if I don’t want to be dealing with low-level stuff all the time, it’s important to have the possibility of accessing the low-level APIs if needed (e.g. for performance bottlenecks, or specific requirements). <strong>Good ecosystem</strong> The better the tools around, the less time you could spend (if you choose to) on building them yourself. <strong>Development on more than one OS</strong> I still haven’t decided what’s going to be my next laptop for work, so it would be nice if my development tools were available for the three main OSs, Windows, Mac, Linux, specially the first two. <strong>Battle-tested</strong> Ideally, the tool will have some games that have been a commercial success, proving that it’s a solid “real-world” alternative, not just used for hobbyist games. <strong>Healthy future</strong> No one wants to invest time in learning a tool and building utilities around it, and then have to start again because that tool gets out of the scene somehow (unmaintained, company out of business, etc.). This is difficult to predict, and there can be very unexpected and difficult to understand decisions when using proprietary tools (see XNA), but we can get a gut feeling to have some confidence that our tools won’t be trashed in the next 3 to 5 years. <strong>Pricing</strong> Not a massive deal, as long as the tool saves you good time, but still important.</p>
+<h3 id="dont-needs">Don’t need’s<a hidden class="anchor" aria-hidden="true" href="#dont-needs">#</a></h3>
+<p>Everything can potentially be useful, but you need to cut off somewhere when deciding. I definitely don’t need 3D features for the games I want to make, so I won’t be taking them into account.</p>
+<h2 id="candidates">Candidates<a hidden class="anchor" aria-hidden="true" href="#candidates">#</a></h2>
+<p>I researched about quite a lot engines, frameworks, libraries, and programming languages, for game development. However, I wanted to pre-select only a couple of tools, to avoid making the decision too long, so I chose the ones that “looked better” (larger community, better suited for making games, baked by a big company, etc.). These are the ones:</p>
+<ul>
+<li>Unity</li>
+<li>Godot</li>
+<li>MonoGame</li>
+<li>Love2D</li>
+<li>Custom tools</li>
+</ul>
+<h2 id="first-round-must-haves">First round: Must Have’s<a hidden class="anchor" aria-hidden="true" href="#first-round-must-haves">#</a></h2>
+<p>I’m going to focus on the Must Have’s first, to discard the options that don’t pass the minimum requirements. Let’s go through all the points.</p>
+<h3 id="development-speed">Development speed<a hidden class="anchor" aria-hidden="true" href="#development-speed">#</a></h3>
+<ul>
+<li>Unity
+<ul>
+<li>Is a game engine with a fully-featured editor. Unity focuses on developers’ productivity by providing lots of features and an assets store.</li>
+<li>Uses C# as the programming language, which is a good compromise between speed and performance.</li>
+</ul>
+</li>
+<li>Godot
+<ul>
+<li>Is similar to Unity, although it has a much smaller assets store. On the contrary, I found working with Godot easier, with a nicer editor, being more 2D-oriented, and using a Python-like language that makes development quite fast.</li>
+</ul>
+</li>
+<li>MonoGame
+<ul>
+<li>Is a framework, which does less for you than engines like Unity. It is still high level enough to have things working quickly, as it handles for you things like rendering, audio or input.</li>
+<li>It doesn’t provide an editor, apart from the Content Pipeline tool to manage assets.</li>
+<li>Uses C#.</li>
+</ul>
+</li>
+<li>Love2D
+<ul>
+<li>Similar to MonoGame, it focuses on providing the basic tools to help the developer get started with coding the game.</li>
+<li>Uses Lua as the programming language, which means that it’s good for prototyping and getting stuff done quickly.</li>
+</ul>
+</li>
+<li>Custom tools: SDL2 + Low level APIs (OpenGL, Vulkan, Metal, console-specific)
+<ul>
+<li>SDL2 is a low level library to handle graphics, audio, and input. It provides you with less out-of-the-box utilities, compared to a framework. It has got bindings for a couple of languages, but I only considered C++ and Rust, as going for the low level approach makes sense if using a proper systems programming language with no garbage collector (this is why I don’t include C# here).</li>
+<li>C++
+<ul>
+<li>Is the industry standard programming language. It generates the most performant code. However, even with all the recent improvements, it’s still quite easy to shoot on your foot. Also, managing dependencies and builds is a pain, compared to other languages.</li>
+</ul>
+</li>
+<li>Rust
+<ul>
+<li>As a programming language, I like it a lot more than C++. Not only has got <em>cargo</em>, which simplifies dependencies management and builds, but also helps you write concurrent and memory safe code, which generate some of the worst kind of bugs a game can have.</li>
+<li>I didn’t consider Rust + existing engines, as they are still very young.</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p>The game engines and frameworks above give me a fast enough workflow to be happy about them, so they pass this test.As much as I like low-level programming, and gives me so much flexibility, going that path would probably be unwise for a solo developer that needs to build its own tech from scratch. Specially with Rust, it sounds like going down a path which is still too brave, as it is still a bit young and doesn’t have a big adoption in the games industry. I really want to eventually use Rust for game dev, but I have to be honest with myself and realise that I wouldn’t be productive with it, compared to other alternatives. Maybe in a few years my feeling will be different. Even using C++ would involve a lot of work on top of low level libraries. I might reconsider this in the future though, specially if I hit any bad roadblocks during my first games.</p>
+<h3 id="platforms-support">Platforms support<a hidden class="anchor" aria-hidden="true" href="#platforms-support">#</a></h3>
+<ul>
+<li>Unity
+<ul>
+<li>Supports all the major platforms (desktop, mobile, consoles), plus a bunch of other platforms.</li>
+</ul>
+</li>
+<li>Godot
+<ul>
+<li>Supports desktop and mobile out of the box. It doesn’t include exports for consoles, but the engine is written in C++ and it&rsquo;s open source, so nothing would stop you from using the native APIs.</li>
+</ul>
+</li>
+<li>MonoGame
+<ul>
+<li>Supports desktop, mobile, and all the major consoles. The integration with the consoles requires talking to the maintainers of MonoGame, though, as NDAs don’t allow including them in an open source project. I haven’t tried them personally, but I’m quite confident that the integration is good.</li>
+</ul>
+</li>
+<li>Love2D
+<ul>
+<li>Supports desktop, and mobile (although it’s not straightforward). It doesn’t support consoles. The engine itself is written in C++, which means that you could potentially add support for consoles. However, the main programming language for the developer is Lua, which implies writing bindings (extra complexity).</li>
+</ul>
+</li>
+<li>Custom tools: SDL2 + Low level APIs (OpenGL, Vulkan, Metal, console-specific)
+<ul>
+<li>C++
+<ul>
+<li>This is the best language to interact with low-level APIs, as the code is usually in C.</li>
+</ul>
+</li>
+<li>Rust
+<ul>
+<li>It is possible to call C code from Rust. It requires bindings tough.</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p>All the options either support many platforms out of the box, or have their source code available, which means that you could add support for the missing ones (mainly consoles). However, languages like Lua or Rust require writing bindings, which means extra complexity and work.As much as I like love2d (my favourite tool for prototyping), it needs some work on the exporting tools. Using the low-level approach, with either C++ or Rust, would also require adding support for some platforms (mainly consoles).</p>
+<h3 id="conclusion">Conclusion<a hidden class="anchor" aria-hidden="true" href="#conclusion">#</a></h3>
+<p>The only options that fit these two requirements so far are Unity, Godot, and MonoGame. I will keep my options open in the future for Rust though, if the ecosystem improves and gets more adoption, and I can afford spending the time to switch.</p>
+<h2 id="second-round-nice-to-haves">Second round: Nice To Have’s<a hidden class="anchor" aria-hidden="true" href="#second-round-nice-to-haves">#</a></h2>
+<p>At this point, there are 3 suitable choices. However, some of them will offer more interesting advantages than others. Let’s have a look at all the points.</p>
+<h3 id="flexibility">Flexibility<a hidden class="anchor" aria-hidden="true" href="#flexibility">#</a></h3>
+<ul>
+<li>Unity
+<ul>
+<li>As with any engine, you need to make you code fit in it. This means that you lose flexibility when writing your code.</li>
+<li>Only C# is supported.</li>
+<li>Unity is proprietary, and the source code is read-only. You can’t modify it or send pull-requests to fix problems or adapt it to your needs.</li>
+</ul>
+</li>
+<li>Godot
+<ul>
+<li>Being an engine, it suffers from the same problem as Unity in terms of the way you have to write your code.</li>
+<li>C++ and GDScript are the main languages, but C# is also supported, as well as Visual Scripting. There are unofficial bindings for other languages, such as Python or Rust.</li>
+<li>It’s open source.</li>
+</ul>
+</li>
+<li>MonoGame
+<ul>
+<li>Being a framework, it doesn’t dictate the way you have to write your code.</li>
+<li>Only C# is supported.</li>
+<li>It’s open source.</li>
+</ul>
+</li>
+</ul>
+<p>MonoGame has better flexibility than the two game engines. Godot offers the largest variety of programming languages to choose from.</p>
+<h3 id="low-initial-investment">Low initial investment<a hidden class="anchor" aria-hidden="true" href="#low-initial-investment">#</a></h3>
+<ul>
+<li>Unity
+<ul>
+<li>Unity is quite a complex engine. It would require a good amount of time to learn. Also, some skills wouldn’t be transferable to other engines.</li>
+</ul>
+</li>
+<li>Godot
+<ul>
+<li>Same as Unity, although Godot is simpler.</li>
+</ul>
+</li>
+<li>MonoGame
+<ul>
+<li>This is a really simple framework that provides the basic blocks and a few other utilities. It requires little time to learn.</li>
+</ul>
+</li>
+</ul>
+<p>MonoGame seems to be easier to learn, as it’s smaller. Although you can get started with the basic stuff on Unity or Godot, and learn-as-you-need new features.</p>
+<h3 id="performance">Performance<a hidden class="anchor" aria-hidden="true" href="#performance">#</a></h3>
+<ul>
+<li>Unity
+<ul>
+<li>Difficult to say. It’s getting more and more optimisations, so I believe that it should have an acceptable performance. However, if you hit a bottleneck, you might be blocked, as you can’t tweak the engine source code.</li>
+</ul>
+</li>
+<li>Godot
+<ul>
+<li>Written in C++, which usually means good performance.</li>
+</ul>
+</li>
+<li>MonoGame
+<ul>
+<li>This is tricky to say. As Unity, it uses C#, which can be slow especially if the garbage collector is triggered at an inconvenient time.</li>
+</ul>
+</li>
+</ul>
+<p>I haven’t tested this area enough, but I can get a feeling. All three options should be ok, specially for 2D games.</p>
+<h3 id="access-to-low-level">Access to low-level<a hidden class="anchor" aria-hidden="true" href="#access-to-low-level">#</a></h3>
+<p>I don’t know much about this yet, and haven’t tried it personally, so I’ll just base my opinion on some research that I’ve done.</p>
+<ul>
+<li>Unity
+<ul>
+<li>It is possible to select the graphics API (DirectX, OpenGL, Metal) to be used. However, the code is closed, which means that you can’t go into the low-level in some situations.</li>
+</ul>
+</li>
+<li>Godot
+<ul>
+<li>Same as Unity. At least, the source code is available, and could be adapted to our needs.</li>
+</ul>
+</li>
+<li>MonoGame
+<ul>
+<li>It is a lower-level tool compared to game engines, which gives you more control.</li>
+</ul>
+</li>
+</ul>
+<p>MonoGame seems to offer the best control over low-level features.</p>
+<h3 id="good-ecosystem">Good ecosystem<a hidden class="anchor" aria-hidden="true" href="#good-ecosystem">#</a></h3>
+<ul>
+<li>Unity
+<ul>
+<li>The asset store is full of useful utilities for developers, some of them for free.</li>
+</ul>
+</li>
+<li>Godot
+<ul>
+<li>Not as good asset store as Unity.</li>
+</ul>
+</li>
+<li>MonoGame
+<ul>
+<li>It has some tools build around the main MonoGame framework, but probably not so many compared to Unity.</li>
+</ul>
+</li>
+</ul>
+<p>Unity beats both Godot and MonoGame here.</p>
+<h3 id="development-on-more-than-one-os">Development on more than one OS<a hidden class="anchor" aria-hidden="true" href="#development-on-more-than-one-os">#</a></h3>
+<ul>
+<li>Unity
+<ul>
+<li>Can be used on Windows and Mac.</li>
+</ul>
+</li>
+<li>Godot
+<ul>
+<li>Can be used on Windows, Mac and Linux.</li>
+</ul>
+</li>
+<li>MonoGame
+<ul>
+<li>Can be used on Windows, Mac and Linux. Also, the main tools (Visual Studio, and Content Pipeline) work on all three.</li>
+</ul>
+</li>
+</ul>
+<p>Unity doesn’t work natively on Linux, although Windows and Mac would probably be my choices for game development.</p>
+<h3 id="battle-tested">Battle-tested<a hidden class="anchor" aria-hidden="true" href="#battle-tested">#</a></h3>
+<ul>
+<li>Unity
+<ul>
+<li>It has, by far, the largest amount of hits and successful games built with it.</li>
+</ul>
+</li>
+<li>Godot
+<ul>
+<li>There aren’t many successful games built with Godot, yet. I think it will be a matter of time though.</li>
+</ul>
+</li>
+<li>MonoGame
+<ul>
+<li>There are a couple of very successful indie games shipped with MonoGame.</li>
+</ul>
+</li>
+</ul>
+<p>Both MonoGame, and specially Unity, have big indie titles out there. I’m not so sure about Godot at the time of writing this blog post.</p>
+<h3 id="healthy-future">Healthy future<a hidden class="anchor" aria-hidden="true" href="#healthy-future">#</a></h3>
+<ul>
+<li>Unity
+<ul>
+<li>Unity seems unstoppable. It’s probably the most used tool by indies.</li>
+</ul>
+</li>
+<li>Godot
+<ul>
+<li>It’s improving a lot, specially in 3D features. I’m concerned about the 2D side though, which is where it really shines. I feel like the developers are more focused on 3D stuff, and bugs on the 2D engine are not high priority.</li>
+</ul>
+</li>
+<li>MonoGame
+<ul>
+<li>This framework is maintained by a couple of people, which makes it the more “fragile” out of the 3 remaining options. However, MonoGame started as a replacement for XNA (which was left behind by Microsoft), and being open source makes me feel confident that someone would pick it up in case it gets unmaintained.</li>
+</ul>
+</li>
+</ul>
+<p>Unity seems to have a rock solid future. Both Godot and MonoGame are open source and have a good community, so they should be relatively safe.</p>
+<h3 id="pricing">Pricing<a hidden class="anchor" aria-hidden="true" href="#pricing">#</a></h3>
+<ul>
+<li>Unity
+<ul>
+<li>Paid, once you need something beyond the basic features, although it’s possible to ship a game with the free license.</li>
+</ul>
+</li>
+<li>Godot
+<ul>
+<li>Free</li>
+</ul>
+</li>
+<li>MonoGame
+<ul>
+<li>Free</li>
+</ul>
+</li>
+</ul>
+<h3 id="conclusion-1">Conclusion<a hidden class="anchor" aria-hidden="true" href="#conclusion-1">#</a></h3>
+<p>For the final round, I would like to choose two different options: a game engine, and a framework. The framework is pretty clear (MonoGame). Out of the two game engines, Unity feels much more mature. Godot is better for 2D, but I found issues with the physics engine that concerned me and made me lose confidence in it. Also, Unity has been used for big games, which is a CV that Godot doesn’t have yet.</p>
+<h2 id="other-tools">Other tools<a hidden class="anchor" aria-hidden="true" href="#other-tools">#</a></h2>
+<p>I should also mention another two options that didn’t go through the pre-selection. Both have very successful games made with them, so it’s interesting to have a brief look at them as well.UnrealEngine 4 is, probably, the best 3D engine out there. But, as I’m going to work on 2D games, this is not really an advantage, and its 2D features are not on par. Also, it’s more complicated than Unity.GameMaker is the second most noticeable tool missing on the list. As much as I think it’s great for 2D games, its prices are too expensive for a solo developer, specially if you plan to release on consoles. Also, being proprietary, it suffers from some of the problems as Unity does.</p>
+<h2 id="final-choice">Final choice<a hidden class="anchor" aria-hidden="true" href="#final-choice">#</a></h2>
+<p>As much as I think Unity is an amazing tool (and looks like the 2019 releases are going to make it even better), it is too closed for me. As a software developer, I can’t give up on making things in my own way, so I prefer a framework that gives me the basic tools and lets me build on top of them. Also, the fact that you can’t adapt Unity’s source code to your needs really puts me off. My last major concern is that you are at Unity’s mercy and changes in their pricing model, the way you can use their tools, licenses, bug-fixing, etc. While you get a lot of good things in return for this trade-off, I personally feel more comfortable with something more open.The only battle-tested open source tool from the list above that fits my requirements is <strong>MonoGame</strong>, which has been used to ship games such as Towerfall, Celeste or Fez. Overall, I think it is a good compromise for programmers who don’t want to constraint themselves to what an engine dictates, but don’t want to go into the low(est) level that SDL, OpenGL, Vulkan, etc. require. Also, it’s open source, which can be a big an advantage (ability to fix bugs on your own, adapt it to your needs, support new platforms without waiting for an official release, etc.). Even the language it uses, C#, is a good compromise between development speed and performance, specially for 2D games.I’ll find out whether MonoGame is the best choice as I make some games with it. If Unity gets open source’d, things would change, and I might consider it again as my first option. Also, as I mentioned before, I’ll keep an eye on Rust. It’s a very promising language to replace C++, and I would eventually like to build my own tech to have complete control, but I feel like Rust is not quite there yet, and also, for now, I should focus on making games, not tech. <strong>NOTE (08/01/2019):</strong> I drafted this post by the end of October. I decided not to edit it, but leave the original post and add a couple of notes. I’ve been using MonoGame since then, and I’m not looking back. I had a few problems on Mac (not-so great IDE, and some <a href="https://github.com/MonoGame/MonoGame/issues/6542">stuttering issues</a>), but on Windows everything feels right. I’d still like to play more with Unity, and I’m learning Rust for the long run. But, for now, MonoGame gives me the degree of control I was expecting, while still being productive, so I’m sticking with it for a while. I also have to say that the developers were really helpful when I had the issues, this is really appreciated and definitely a bonus. <strong>NOTE (10/01/2019):</strong> Here we go, <a href="https://twitter.com/SpiltMilkStudio/status/1083354108952743936">someone had problems with Unity’s terms of service</a>.  This is what concerns me the most and makes me stay away from an otherwise good tool. If they become more open, I’ll reconsider it. Unfortunately, this is an example of the concerns explained above. <strong>NOTE (01/02/2019):</strong><a href="https://blogs.unity3d.com/2019/01/16/updated-terms-of-service-and-commitment-to-being-an-open-platform/">Unity updated their Terms of Service</a> a few weeks ago. This is a good move towards becoming a more open platform.</p>
+
+
+  </div>
+
+  <footer class="post-footer">
+    <ul class="post-tags">
+      <li><a href="http://localhost:33523/tags/gamedev/">Gamedev</a></li>
+    </ul>
+
+<ul class="share-buttons">
+    <li>
+        <a target="_blank" rel="noopener noreferrer" aria-label="share Choosing my game development tech on x"
+            href="https://x.com/intent/tweet/?text=Choosing%20my%20game%20development%20tech&amp;url=http%3a%2f%2flocalhost%3a33523%2fchoosing-my-game-development-tech%2f&amp;hashtags=gamedev">
+            <svg version="1.1" viewBox="0 0 512 512" xml:space="preserve" height="30px" width="30px" fill="currentColor">
+                <path
+                    d="M512 62.554 L 512 449.446 C 512 483.97 483.97 512 449.446 512 L 62.554 512 C 28.03 512 0 483.97 0 449.446 L 0 62.554 C 0 28.03 28.029 0 62.554 0 L 449.446 0 C 483.971 0 512 28.03 512 62.554 Z M 269.951 190.75 L 182.567 75.216 L 56 75.216 L 207.216 272.95 L 63.9 436.783 L 125.266 436.783 L 235.9 310.383 L 332.567 436.783 L 456 436.783 L 298.367 228.367 L 432.367 75.216 L 371.033 75.216 Z M 127.633 110 L 164.101 110 L 383.481 400.065 L 349.5 400.065 Z" />
+            </svg>
+        </a>
+    </li>
+    <li>
+        <a target="_blank" rel="noopener noreferrer" aria-label="share Choosing my game development tech on linkedin"
+            href="https://www.linkedin.com/shareArticle?mini=true&amp;url=http%3a%2f%2flocalhost%3a33523%2fchoosing-my-game-development-tech%2f&amp;title=Choosing%20my%20game%20development%20tech&amp;summary=Choosing%20my%20game%20development%20tech&amp;source=http%3a%2f%2flocalhost%3a33523%2fchoosing-my-game-development-tech%2f">
+            <svg version="1.1" viewBox="0 0 512 512" xml:space="preserve" height="30px" width="30px" fill="currentColor">
+                <path
+                    d="M449.446,0c34.525,0 62.554,28.03 62.554,62.554l0,386.892c0,34.524 -28.03,62.554 -62.554,62.554l-386.892,0c-34.524,0 -62.554,-28.03 -62.554,-62.554l0,-386.892c0,-34.524 28.029,-62.554 62.554,-62.554l386.892,0Zm-288.985,423.278l0,-225.717l-75.04,0l0,225.717l75.04,0Zm270.539,0l0,-129.439c0,-69.333 -37.018,-101.586 -86.381,-101.586c-39.804,0 -57.634,21.891 -67.617,37.266l0,-31.958l-75.021,0c0.995,21.181 0,225.717 0,225.717l75.02,0l0,-126.056c0,-6.748 0.486,-13.492 2.474,-18.315c5.414,-13.475 17.767,-27.434 38.494,-27.434c27.135,0 38.007,20.707 38.007,51.037l0,120.768l75.024,0Zm-307.552,-334.556c-25.674,0 -42.448,16.879 -42.448,39.002c0,21.658 16.264,39.002 41.455,39.002l0.484,0c26.165,0 42.452,-17.344 42.452,-39.002c-0.485,-22.092 -16.241,-38.954 -41.943,-39.002Z" />
+            </svg>
+        </a>
+    </li>
+    <li>
+        <a target="_blank" rel="noopener noreferrer" aria-label="share Choosing my game development tech on reddit"
+            href="https://reddit.com/submit?url=http%3a%2f%2flocalhost%3a33523%2fchoosing-my-game-development-tech%2f&title=Choosing%20my%20game%20development%20tech">
+            <svg version="1.1" viewBox="0 0 512 512" xml:space="preserve" height="30px" width="30px" fill="currentColor">
+                <path
+                    d="M449.446,0c34.525,0 62.554,28.03 62.554,62.554l0,386.892c0,34.524 -28.03,62.554 -62.554,62.554l-386.892,0c-34.524,0 -62.554,-28.03 -62.554,-62.554l0,-386.892c0,-34.524 28.029,-62.554 62.554,-62.554l386.892,0Zm-3.446,265.638c0,-22.964 -18.616,-41.58 -41.58,-41.58c-11.211,0 -21.361,4.457 -28.841,11.666c-28.424,-20.508 -67.586,-33.757 -111.204,-35.278l18.941,-89.121l61.884,13.157c0.756,15.734 13.642,28.29 29.56,28.29c16.407,0 29.706,-13.299 29.706,-29.701c0,-16.403 -13.299,-29.702 -29.706,-29.702c-11.666,0 -21.657,6.792 -26.515,16.578l-69.105,-14.69c-1.922,-0.418 -3.939,-0.042 -5.585,1.036c-1.658,1.073 -2.811,2.761 -3.224,4.686l-21.152,99.438c-44.258,1.228 -84.046,14.494 -112.837,35.232c-7.468,-7.164 -17.589,-11.591 -28.757,-11.591c-22.965,0 -41.585,18.616 -41.585,41.58c0,16.896 10.095,31.41 24.568,37.918c-0.639,4.135 -0.99,8.328 -0.99,12.576c0,63.977 74.469,115.836 166.33,115.836c91.861,0 166.334,-51.859 166.334,-115.836c0,-4.218 -0.347,-8.387 -0.977,-12.493c14.564,-6.47 24.735,-21.034 24.735,-38.001Zm-119.474,108.193c-20.27,20.241 -59.115,21.816 -70.534,21.816c-11.428,0 -50.277,-1.575 -70.522,-21.82c-3.007,-3.008 -3.007,-7.882 0,-10.889c3.003,-2.999 7.882,-3.003 10.885,0c12.777,12.781 40.11,17.317 59.637,17.317c19.522,0 46.86,-4.536 59.657,-17.321c3.016,-2.999 7.886,-2.995 10.885,0.008c3.008,3.011 3.003,7.882 -0.008,10.889Zm-5.23,-48.781c-16.373,0 -29.701,-13.324 -29.701,-29.698c0,-16.381 13.328,-29.714 29.701,-29.714c16.378,0 29.706,13.333 29.706,29.714c0,16.374 -13.328,29.698 -29.706,29.698Zm-160.386,-29.702c0,-16.381 13.328,-29.71 29.714,-29.71c16.369,0 29.689,13.329 29.689,29.71c0,16.373 -13.32,29.693 -29.689,29.693c-16.386,0 -29.714,-13.32 -29.714,-29.693Z" />
+            </svg>
+        </a>
+    </li>
+    <li>
+        <a target="_blank" rel="noopener noreferrer" aria-label="share Choosing my game development tech on facebook"
+            href="https://facebook.com/sharer/sharer.php?u=http%3a%2f%2flocalhost%3a33523%2fchoosing-my-game-development-tech%2f">
+            <svg version="1.1" viewBox="0 0 512 512" xml:space="preserve" height="30px" width="30px" fill="currentColor">
+                <path
+                    d="M449.446,0c34.525,0 62.554,28.03 62.554,62.554l0,386.892c0,34.524 -28.03,62.554 -62.554,62.554l-106.468,0l0,-192.915l66.6,0l12.672,-82.621l-79.272,0l0,-53.617c0,-22.603 11.073,-44.636 46.58,-44.636l36.042,0l0,-70.34c0,0 -32.71,-5.582 -63.982,-5.582c-65.288,0 -107.96,39.569 -107.96,111.204l0,62.971l-72.573,0l0,82.621l72.573,0l0,192.915l-191.104,0c-34.524,0 -62.554,-28.03 -62.554,-62.554l0,-386.892c0,-34.524 28.029,-62.554 62.554,-62.554l386.892,0Z" />
+            </svg>
+        </a>
+    </li>
+    <li>
+        <a target="_blank" rel="noopener noreferrer" aria-label="share Choosing my game development tech on whatsapp"
+            href="https://api.whatsapp.com/send?text=Choosing%20my%20game%20development%20tech%20-%20http%3a%2f%2flocalhost%3a33523%2fchoosing-my-game-development-tech%2f">
+            <svg version="1.1" viewBox="0 0 512 512" xml:space="preserve" height="30px" width="30px" fill="currentColor">
+                <path
+                    d="M449.446,0c34.525,0 62.554,28.03 62.554,62.554l0,386.892c0,34.524 -28.03,62.554 -62.554,62.554l-386.892,0c-34.524,0 -62.554,-28.03 -62.554,-62.554l0,-386.892c0,-34.524 28.029,-62.554 62.554,-62.554l386.892,0Zm-58.673,127.703c-33.842,-33.881 -78.847,-52.548 -126.798,-52.568c-98.799,0 -179.21,80.405 -179.249,179.234c-0.013,31.593 8.241,62.428 23.927,89.612l-25.429,92.884l95.021,-24.925c26.181,14.28 55.659,21.807 85.658,21.816l0.074,0c98.789,0 179.206,-80.413 179.247,-179.243c0.018,-47.895 -18.61,-92.93 -52.451,-126.81Zm-126.797,275.782l-0.06,0c-26.734,-0.01 -52.954,-7.193 -75.828,-20.767l-5.441,-3.229l-56.386,14.792l15.05,-54.977l-3.542,-5.637c-14.913,-23.72 -22.791,-51.136 -22.779,-79.287c0.033,-82.142 66.867,-148.971 149.046,-148.971c39.793,0.014 77.199,15.531 105.329,43.692c28.128,28.16 43.609,65.592 43.594,105.4c-0.034,82.149 -66.866,148.983 -148.983,148.984Zm81.721,-111.581c-4.479,-2.242 -26.499,-13.075 -30.604,-14.571c-4.105,-1.495 -7.091,-2.241 -10.077,2.241c-2.986,4.483 -11.569,14.572 -14.182,17.562c-2.612,2.988 -5.225,3.364 -9.703,1.12c-4.479,-2.241 -18.91,-6.97 -36.017,-22.23c-13.314,-11.876 -22.304,-26.542 -24.916,-31.026c-2.612,-4.484 -0.279,-6.908 1.963,-9.14c2.016,-2.007 4.48,-5.232 6.719,-7.847c2.24,-2.615 2.986,-4.484 4.479,-7.472c1.493,-2.99 0.747,-5.604 -0.374,-7.846c-1.119,-2.241 -10.077,-24.288 -13.809,-33.256c-3.635,-8.733 -7.327,-7.55 -10.077,-7.688c-2.609,-0.13 -5.598,-0.158 -8.583,-0.158c-2.986,0 -7.839,1.121 -11.944,5.604c-4.105,4.484 -15.675,15.32 -15.675,37.364c0,22.046 16.048,43.342 18.287,46.332c2.24,2.99 31.582,48.227 76.511,67.627c10.685,4.615 19.028,7.371 25.533,9.434c10.728,3.41 20.492,2.929 28.209,1.775c8.605,-1.285 26.499,-10.833 30.231,-21.295c3.732,-10.464 3.732,-19.431 2.612,-21.298c-1.119,-1.869 -4.105,-2.99 -8.583,-5.232Z" />
+            </svg>
+        </a>
+    </li>
+    <li>
+        <a target="_blank" rel="noopener noreferrer" aria-label="share Choosing my game development tech on telegram"
+            href="https://telegram.me/share/url?text=Choosing%20my%20game%20development%20tech&amp;url=http%3a%2f%2flocalhost%3a33523%2fchoosing-my-game-development-tech%2f">
+            <svg version="1.1" xml:space="preserve" viewBox="2 2 28 28" height="30px" width="30px" fill="currentColor">
+                <path
+                    d="M26.49,29.86H5.5a3.37,3.37,0,0,1-2.47-1,3.35,3.35,0,0,1-1-2.47V5.48A3.36,3.36,0,0,1,3,3,3.37,3.37,0,0,1,5.5,2h21A3.38,3.38,0,0,1,29,3a3.36,3.36,0,0,1,1,2.46V26.37a3.35,3.35,0,0,1-1,2.47A3.38,3.38,0,0,1,26.49,29.86Zm-5.38-6.71a.79.79,0,0,0,.85-.66L24.73,9.24a.55.55,0,0,0-.18-.46.62.62,0,0,0-.41-.17q-.08,0-16.53,6.11a.59.59,0,0,0-.41.59.57.57,0,0,0,.43.52l4,1.24,1.61,4.83a.62.62,0,0,0,.63.43.56.56,0,0,0,.4-.17L16.54,20l4.09,3A.9.9,0,0,0,21.11,23.15ZM13.8,20.71l-1.21-4q8.72-5.55,8.78-5.55c.15,0,.23,0,.23.16a.18.18,0,0,1,0,.06s-2.51,2.3-7.52,6.8Z" />
+            </svg>
+        </a>
+    </li>
+    <li>
+        <a target="_blank" rel="noopener noreferrer" aria-label="share Choosing my game development tech on ycombinator"
+            href="https://news.ycombinator.com/submitlink?t=Choosing%20my%20game%20development%20tech&u=http%3a%2f%2flocalhost%3a33523%2fchoosing-my-game-development-tech%2f">
+            <svg version="1.1" xml:space="preserve" width="30px" height="30px" viewBox="0 0 512 512" fill="currentColor"
+                xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape">
+                <path
+                    d="M449.446 0C483.971 0 512 28.03 512 62.554L512 449.446C512 483.97 483.97 512 449.446 512L62.554 512C28.03 512 0 483.97 0 449.446L0 62.554C0 28.03 28.029 0 62.554 0L449.446 0ZM183.8767 87.9921H121.8427L230.6673 292.4508V424.0079H281.3328V292.4508L390.1575 87.9921H328.1233L256 238.2489z" />
+            </svg>
+        </a>
+    </li>
+</ul>
+
+  </footer>
+</article>
+    </main>
+    
+<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
+        <path d="M12 6H0l6-6z" />
+    </svg>
+</a>
+
+<script>
+    let menu = document.getElementById('menu');
+    if (menu) {
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
+        }
+        
+        menu.onscroll = function () {
+            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        }
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+            var id = this.getAttribute("href").substr(1);
+            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                    behavior: "smooth"
+                });
+            } else {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+            }
+            if (id === "top") {
+                history.replaceState(null, null, " ");
+            } else {
+                history.pushState(null, null, `#${id}`);
+            }
+        });
+    });
+
+</script>
+<script>
+    var mybutton = document.getElementById("top-link");
+    window.onscroll = function () {
+        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
+            mybutton.style.visibility = "visible";
+            mybutton.style.opacity = "1";
+        } else {
+            mybutton.style.visibility = "hidden";
+            mybutton.style.opacity = "0";
+        }
+    };
+
+</script>
+<script>
+    document.querySelectorAll('pre > code').forEach((codeblock) => {
+        const container = codeblock.parentNode.parentNode;
+
+        const copybutton = document.createElement('button');
+        copybutton.classList.add('copy-code');
+        copybutton.innerHTML = 'copy';
+
+        function copyingDone() {
+            copybutton.innerHTML = 'copied!';
+            setTimeout(() => {
+                copybutton.innerHTML = 'copy';
+            }, 2000);
+        }
+
+        copybutton.addEventListener('click', (cb) => {
+            if ('clipboard' in navigator) {
+                navigator.clipboard.writeText(codeblock.textContent);
+                copyingDone();
+                return;
+            }
+
+            const range = document.createRange();
+            range.selectNodeContents(codeblock);
+            const selection = window.getSelection();
+            selection.removeAllRanges();
+            selection.addRange(range);
+            try {
+                document.execCommand('copy');
+                copyingDone();
+            } catch (e) { };
+            selection.removeRange(range);
+        });
+
+        if (container.classList.contains("highlight")) {
+            container.appendChild(copybutton);
+        } else if (container.parentNode.firstChild == container) {
+            
+        } else if (codeblock.parentNode.parentNode.parentNode.parentNode.parentNode.nodeName == "TABLE") {
+            
+            codeblock.parentNode.parentNode.parentNode.parentNode.parentNode.appendChild(copybutton);
+        } else {
+            
+            codeblock.parentNode.appendChild(copybutton);
+        }
+    });
+</script>
+</body>
+
+</html>

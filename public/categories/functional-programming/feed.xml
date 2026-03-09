@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Functional-Programming on The Programming Corner</title>
+    <link>http://localhost:33523/categories/functional-programming/</link>
+    <description>Recent content in Functional-Programming on The Programming Corner</description>
+    <generator>Hugo</generator>
+    <language>en-GB</language>
+    <lastBuildDate>Wed, 24 Jan 2018 19:04:22 +0000</lastBuildDate>
+    <atom:link href="http://localhost:33523/categories/functional-programming/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Lambda Calculus in Clojure (Part 2)</title>
+      <link>http://localhost:33523/lambda-calculus-in-clojure-part-2/</link>
+      <pubDate>Wed, 24 Jan 2018 19:04:22 +0000</pubDate>
+       <guid isPermaLink="false">http://srodrigo.me/?p=278</guid> 
+      <description>&lt;p&gt;In &lt;a href=&#34;http://localhost:33523/lambda-calculus-in-clojure-part-1/&#34;&gt;Part 1&lt;/a&gt;, we built a boolean algebra using Church Encoding. In this post, we are going to reuse some of the previous work to build a similar algebra, this time for numerals.&lt;/p&gt;
+&lt;h2 id=&#34;church-numerals&#34;&gt;Church numerals&lt;/h2&gt;
+&lt;p&gt;In the algebra we built in the previous post, Church booleans were encoded using higher-order functions. The way Church numerals are represented is similar: given a number &lt;code&gt;n&lt;/code&gt; and a function &lt;code&gt;f&lt;/code&gt;, the Church numeral of &lt;code&gt;n&lt;/code&gt; is the number of times &lt;code&gt;f&lt;/code&gt; encapsulates &lt;code&gt;n&lt;/code&gt;. For example, for &lt;code&gt;n = 3&lt;/code&gt;, the function &lt;code&gt;f&lt;/code&gt; encapsulates &lt;code&gt;n&lt;/code&gt; three times:&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Lambda Calculus in Clojure (Part 1)</title>
+      <link>http://localhost:33523/lambda-calculus-in-clojure-part-1/</link>
+      <pubDate>Thu, 14 Dec 2017 18:05:39 +0000</pubDate>
+       <guid isPermaLink="false">http://srodrigo.me/?p=258</guid> 
+      <description>&lt;p&gt;Lambda Calculus is the smallest programming language. As we saw on my &lt;a href=&#34;http://localhost:33523/lambda-calculus-for-mortal-developers/&#34;&gt;previous post&lt;/a&gt;, the only building blocks available are functions, variables and expressions. There are no built-in primitive values or operations. How can we then solve real-world problems using Lambda Calculus?&lt;/p&gt;
+&lt;p&gt;In this post, we are going to create a set of building blocks, using lambda expressions, to calculate boolean expressions. For this, we are going to use &lt;a href=&#34;https://clojure.org/&#34;&gt;Clojure&lt;/a&gt;, which is a dynamic functional language based on Lambda Calculus.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Lambda Calculus for mortal developers</title>
+      <link>http://localhost:33523/lambda-calculus-for-mortal-developers/</link>
+      <pubDate>Thu, 09 Nov 2017 17:00:49 +0000</pubDate>
+       <guid isPermaLink="false">http://srodrigo.me/?p=232</guid> 
+      <description>&lt;h1 id=&#34;lambda-calculus-for-mortal-developers&#34;&gt;Lambda Calculus for mortal developers&lt;/h1&gt;
+&lt;p&gt;Lambda Calculus sounds like an arcane term that only functional programming wizards can understand. Nothing could be further from the truth. We use Lambda Calculus everyday when we program. It is the most reducible form of all Functional Programming languages; the primitive building block of Functional Programming.&lt;/p&gt;
+&lt;h2 id=&#34;the-atoms-of-lambda-calculus&#34;&gt;The atoms of Lambda Calculus&lt;/h2&gt;
+&lt;p&gt;Lambda Calculus is based on three basic building blocks: &lt;strong&gt;expressions&lt;/strong&gt;, &lt;strong&gt;variables&lt;/strong&gt; and &lt;strong&gt;functions&lt;/strong&gt;, which are combined to form other expressions.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

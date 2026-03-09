@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Craftmanship on The Programming Corner</title>
+    <link>http://localhost:33523/categories/craftmanship/</link>
+    <description>Recent content in Craftmanship on The Programming Corner</description>
+    <generator>Hugo</generator>
+    <language>en-GB</language>
+    <lastBuildDate>Mon, 11 Jul 2016 13:41:52 +0000</lastBuildDate>
+    <atom:link href="http://localhost:33523/categories/craftmanship/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Rush Age</title>
+      <link>http://localhost:33523/the-rush-age/</link>
+      <pubDate>Mon, 11 Jul 2016 13:41:52 +0000</pubDate>
+       <guid isPermaLink="false">http://srodrigo.me/?p=183</guid> 
+      <description>&lt;p&gt;We live in the rush age. We are literally overwhelmed by the amount of things we have to do, both at work and outside it. We leave work and have a bunch of emails, Facebook notifications, tweets, text messages (among others), waiting for response. Even worse, we are in bed keeping an eye open looking at our mobile phone in case we get a new notification. &lt;a href=&#34;http://www.nytimes.com/2016/06/12/fashion/internet-technology-phones-introspection.html?_r=0&#34;&gt;This is ridiculous&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;As software developers, the same thing happens at work. The feeling is that we need to be more and more productive. We have access to a **huge** amount of information and tools in order to achieve this (Google, Stack Overflow, that new library that claims to simplify your life 1% better than the one your are currently using, etc.). But the feeling I get is that all of this is turning us into consuming machines. We consume information, process it and pack it again as soon as possible. Our output? Mostly code. And how does this work? Let&amp;rsquo;s see an example:&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>My Apps on The Programming Corner</title>
+    <link>http://localhost:33523/my-apps/</link>
+    <description>Recent content in My Apps on The Programming Corner</description>
+    <generator>Hugo</generator>
+    <language>en-GB</language>
+    <lastBuildDate>Fri, 24 Jun 2022 06:35:31 +0000</lastBuildDate>
+    <atom:link href="http://localhost:33523/my-apps/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Cards Scan Prototype</title>
+      <link>http://localhost:33523/my-apps/cards-scan-prototype/</link>
+      <pubDate>Fri, 24 Jun 2022 06:35:31 +0000</pubDate>
+       <guid isPermaLink="false">http://srodrigo.me/?page_id=540</guid> 
+      <description></description>
+    </item>
+  </channel>
+</rss>

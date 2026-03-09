@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Posts on The Programming Corner</title>
+    <link>http://localhost:33523/posts/</link>
+    <description>Recent content in Posts on The Programming Corner</description>
+    <generator>Hugo</generator>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 11 Jan 2022 15:00:56 +0000</lastBuildDate>
+    <atom:link href="http://localhost:33523/posts/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Building a React walking skeleton: Introduction</title>
+      <link>http://localhost:33523/building-a-react-walking-skeleton-introduction/</link>
+      <pubDate>Tue, 11 Jan 2022 15:00:56 +0000</pubDate>
+       <guid isPermaLink="false">http://srodrigo.me/?p=529</guid> 
+      <description>&lt;p&gt;Front-end development has evolved in the last few years, and has become a complex beast on its own. This series of blog posts will take us through the process of building a React walking skeleton from scratch for client-side applications.&lt;/p&gt;
+&lt;p&gt;We will outline, and maybe implement, a small React application that will serve us as a playground. The scope will be small enough to set up all the pieces of the system without getting lost into the details of developing complex features. One important aspect will be &lt;a href=&#34;https://en.wikipedia.org/wiki/CI/CD&#34;&gt;CI/CD&lt;/a&gt;, a common development practice these days, even for front-end applications.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>One game a week #1</title>
+      <link>http://localhost:33523/one-game-a-week-1/</link>
+      <pubDate>Thu, 24 Sep 2020 19:15:40 +0000</pubDate>
+       <guid isPermaLink="false">http://srodrigo.me/?p=468</guid> 
+      <description>&lt;p&gt;I finished my first game jam. For real. This was my… fourth or fifth attempt to participate in a game jam. Previously, I would quit if I didn’t like the theme, or if I got something going on that didn’t let me focus on the game jam. I would also overscope, then quit as there was no way I could finish something on time. This was all wrong, as the whole point of a game jam is to have fun and learn. But, this time, I did it.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Designing my first video game</title>
+      <link>http://localhost:33523/designing-my-first-video-game/</link>
+      <pubDate>Mon, 28 Jan 2019 15:30:07 +0000</pubDate>
+       <guid isPermaLink="false">http://srodrigo.me/?p=353</guid> 
+      <description>&lt;h2 id=&#34;introduction&#34;&gt;Introduction&lt;/h2&gt;
+&lt;p&gt;Finally, after years of playing around with game development and making prototypes and unfinished games, I started making a real game that I will release in a couple of weeks. I wanted to explain what’s the design process I followed.Prior to this one, I started another game a few months ago. It requires a lot of hand-crafted content to make it a viable game, and I felt that it would take me too long for a first game, so I decided to park it and start again, much smaller.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Choosing my game development tech</title>
+      <link>http://localhost:33523/choosing-my-game-development-tech/</link>
+      <pubDate>Fri, 11 Jan 2019 13:00:32 +0000</pubDate>
+       <guid isPermaLink="false">http://srodrigo.me/?p=343</guid> 
+      <description>&lt;h2 id=&#34;introduction&#34;&gt;Introduction&lt;/h2&gt;
+&lt;p&gt;As I went &lt;a href=&#34;http://localhost:33523/getting-into-game-development/&#34;&gt;full-time into game development recently&lt;/a&gt;, I started having a more serious look into game development tools. I already spent some time at the beginning of the year, and tried game engines such as Unity or Godot, and frameworks such as love2d. But now that I’m going all in, I needed to do a proper research to decide what tool suits me better.&lt;/p&gt;
+&lt;h2 id=&#34;requirements&#34;&gt;Requirements&lt;/h2&gt;
+&lt;p&gt;Before studying the tools available, I had to make sure I had a clear idea about what my requirements are. This is not a easy task, as you cool potentially need anything, depending on the next game you are going to make. I’m going to focus on 2D games, as I like them more than 3D ones, and are also easier to make (which is appreciated when you work solo or in a small team). Given this, I tried to constraint myself to the following:&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The 4 pillars of game development</title>
+      <link>http://localhost:33523/the-4-pillars-of-game-development/</link>
+      <pubDate>Mon, 10 Dec 2018 14:45:25 +0000</pubDate>
+       <guid isPermaLink="false">http://srodrigo.me/?p=337</guid> 
+      <description>&lt;p&gt;Making a video game involves combining very different disciplines together, varying from arts to technology. As if we had a palette and an empty canvas, we take some parts of each one, mix them together, and create a game. All of these areas are important. Even if some games minimise the use of some of them, the most acclaimed games usually shine at all of them.Each of these disciplines can take a decade or longer to get good at them, and a whole life to master. So, it is quite common to find people specialising in one, or even just in a subarea.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>My favourite excuses for not getting started in game development</title>
+      <link>http://localhost:33523/my-favourite-excuses-for-not-getting-started-in-game-development/</link>
+      <pubDate>Mon, 26 Nov 2018 13:00:02 +0000</pubDate>
+       <guid isPermaLink="false">http://srodrigo.me/?p=317</guid> 
+      <description>&lt;p&gt;I have been thinking about some of the most common excuses people (including me) make for not getting started in game development. Even having some truth behind, all of them can be easily countered. The excuses below are focused on indie development, although some of them also apply to pursuing a career at a games studio.I’m sure there are more, but here are my favourite ones:&lt;/p&gt;
+&lt;h3 id=&#34;i-dont-know-where-to-start&#34;&gt;I don’t know where to start&lt;/h3&gt;
+&lt;p&gt;This could have been a valid excuse 20 years ago (well, those 3 1/4 disks attached to computer magazines..), but today we just need to search on Google and dozens solutions appear in front of your us within seconds. We live in the information overload era, so this excuse is trivial to beat.Anyway, here are a couple of resources to get started: &lt;a href=&#34;https://www.reddit.com/r/gamedev/wiki/getting_started/&#34;&gt;https://www.reddit.com/r/gamedev/wiki/getting_started/&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Getting into game development</title>
+      <link>http://localhost:33523/getting-into-game-development/</link>
+      <pubDate>Wed, 14 Nov 2018 10:15:06 +0000</pubDate>
+       <guid isPermaLink="false">http://srodrigo.me/?p=304</guid> 
+      <description>&lt;p&gt;After quitting my job at Codurance to work on my own projects, and considering different options, I decided to finally get into indie game development.&lt;/p&gt;
+&lt;h3 id=&#34;wait-what-about-the-famous-indiepocalypse&#34;&gt;Wait, what about the famous indiepocalypse?&lt;/h3&gt;
+&lt;p&gt;I know. The market is crowded, there&amp;rsquo;s lots of shovelware and discoverability is a problem. Indies make peanuts in average. All looks terrible. But, let&amp;rsquo;s look at the past, when has game development been easy?&lt;/p&gt;
+&lt;p&gt;Discoverability problems? Yeah, tell those folks how had to sell their games in magazines.
+Overcrowded market with clones? Sure, as it happened a few decades ago with arcade machines cloning Pong.
+Most indies making little money? True, yet this is no news really.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Lambda Calculus in Clojure (Part 2)</title>
+      <link>http://localhost:33523/lambda-calculus-in-clojure-part-2/</link>
+      <pubDate>Wed, 24 Jan 2018 19:04:22 +0000</pubDate>
+       <guid isPermaLink="false">http://srodrigo.me/?p=278</guid> 
+      <description>&lt;p&gt;In &lt;a href=&#34;http://localhost:33523/lambda-calculus-in-clojure-part-1/&#34;&gt;Part 1&lt;/a&gt;, we built a boolean algebra using Church Encoding. In this post, we are going to reuse some of the previous work to build a similar algebra, this time for numerals.&lt;/p&gt;
+&lt;h2 id=&#34;church-numerals&#34;&gt;Church numerals&lt;/h2&gt;
+&lt;p&gt;In the algebra we built in the previous post, Church booleans were encoded using higher-order functions. The way Church numerals are represented is similar: given a number &lt;code&gt;n&lt;/code&gt; and a function &lt;code&gt;f&lt;/code&gt;, the Church numeral of &lt;code&gt;n&lt;/code&gt; is the number of times &lt;code&gt;f&lt;/code&gt; encapsulates &lt;code&gt;n&lt;/code&gt;. For example, for &lt;code&gt;n = 3&lt;/code&gt;, the function &lt;code&gt;f&lt;/code&gt; encapsulates &lt;code&gt;n&lt;/code&gt; three times:&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Lambda Calculus in Clojure (Part 1)</title>
+      <link>http://localhost:33523/lambda-calculus-in-clojure-part-1/</link>
+      <pubDate>Thu, 14 Dec 2017 18:05:39 +0000</pubDate>
+       <guid isPermaLink="false">http://srodrigo.me/?p=258</guid> 
+      <description>&lt;p&gt;Lambda Calculus is the smallest programming language. As we saw on my &lt;a href=&#34;http://localhost:33523/lambda-calculus-for-mortal-developers/&#34;&gt;previous post&lt;/a&gt;, the only building blocks available are functions, variables and expressions. There are no built-in primitive values or operations. How can we then solve real-world problems using Lambda Calculus?&lt;/p&gt;
+&lt;p&gt;In this post, we are going to create a set of building blocks, using lambda expressions, to calculate boolean expressions. For this, we are going to use &lt;a href=&#34;https://clojure.org/&#34;&gt;Clojure&lt;/a&gt;, which is a dynamic functional language based on Lambda Calculus.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Falling into Machine Learning</title>
+      <link>http://localhost:33523/falling-into-machine-learning/</link>
+      <pubDate>Tue, 21 Nov 2017 09:48:26 +0000</pubDate>
+       <guid isPermaLink="false">http://srodrigo.me/?p=250</guid> 
+      <description>&lt;p&gt;Recently, I rediscovered my passion for Mathematics and Artificial Intelligence, which I used to hate during my degree in Computer Sciences. Lately, I’ve been focused on Software Design, Automated Testing, Microservices, and Functional Programming. I also love learning new programming languages, so I’ve been wondering whether to go deeper into Golang, Scala or Python. But, in the end, all of them are tools; tools for building what kind of things? In my case, my day-to-day job consists in building and maintaining Microservices, as a full-stack developer. I like it, it’s challenging and you need to have many different skills. But, at some point, I started to look for something completely different to learn in my spare time.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Lambda Calculus for mortal developers</title>
+      <link>http://localhost:33523/lambda-calculus-for-mortal-developers/</link>
+      <pubDate>Thu, 09 Nov 2017 17:00:49 +0000</pubDate>
+       <guid isPermaLink="false">http://srodrigo.me/?p=232</guid> 
+      <description>&lt;h1 id=&#34;lambda-calculus-for-mortal-developers&#34;&gt;Lambda Calculus for mortal developers&lt;/h1&gt;
+&lt;p&gt;Lambda Calculus sounds like an arcane term that only functional programming wizards can understand. Nothing could be further from the truth. We use Lambda Calculus everyday when we program. It is the most reducible form of all Functional Programming languages; the primitive building block of Functional Programming.&lt;/p&gt;
+&lt;h2 id=&#34;the-atoms-of-lambda-calculus&#34;&gt;The atoms of Lambda Calculus&lt;/h2&gt;
+&lt;p&gt;Lambda Calculus is based on three basic building blocks: &lt;strong&gt;expressions&lt;/strong&gt;, &lt;strong&gt;variables&lt;/strong&gt; and &lt;strong&gt;functions&lt;/strong&gt;, which are combined to form other expressions.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Setting up Scala on Android</title>
+      <link>http://localhost:33523/setting-up-scala-on-android/</link>
+      <pubDate>Tue, 18 Oct 2016 08:31:03 +0000</pubDate>
+       <guid isPermaLink="false">http://srodrigo.me/?p=196</guid> 
+      <description>&lt;p&gt;Scala can be used to build Android applications, as an alternative to Java or Kotlin. Unlike them, setting up an Android project in Scala with SBT is not straightforward, and can give us some headaches to get it right. To show how this can be done, we are going to create new project template using the Android SDK Plugin for SBT.&lt;/p&gt;
+&lt;h2 id=&#34;required-tools&#34;&gt;Required tools&lt;/h2&gt;
+&lt;p&gt;In order to develop Android apps in Scala, you need a minimum set of tools: &lt;a href=&#34;http://www.scala-sbt.org/&#34;&gt;Homebrew&lt;/a&gt; and &lt;a href=&#34;https://developer.android.com/studio/index.html&#34;&gt;Android SDK&lt;/a&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The Rush Age</title>
+      <link>http://localhost:33523/the-rush-age/</link>
+      <pubDate>Mon, 11 Jul 2016 13:41:52 +0000</pubDate>
+       <guid isPermaLink="false">http://srodrigo.me/?p=183</guid> 
+      <description>&lt;p&gt;We live in the rush age. We are literally overwhelmed by the amount of things we have to do, both at work and outside it. We leave work and have a bunch of emails, Facebook notifications, tweets, text messages (among others), waiting for response. Even worse, we are in bed keeping an eye open looking at our mobile phone in case we get a new notification. &lt;a href=&#34;http://www.nytimes.com/2016/06/12/fashion/internet-technology-phones-introspection.html?_r=0&#34;&gt;This is ridiculous&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;As software developers, the same thing happens at work. The feeling is that we need to be more and more productive. We have access to a **huge** amount of information and tools in order to achieve this (Google, Stack Overflow, that new library that claims to simplify your life 1% better than the one your are currently using, etc.). But the feeling I get is that all of this is turning us into consuming machines. We consume information, process it and pack it again as soon as possible. Our output? Mostly code. And how does this work? Let&amp;rsquo;s see an example:&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Was it worth writing automated tests?</title>
+      <link>http://localhost:33523/was-it-worth-writing-automated-tests/</link>
+      <pubDate>Mon, 21 Dec 2015 19:17:41 +0000</pubDate>
+       <guid isPermaLink="false">http://srodrigo.me/?p=127</guid> 
+      <description>&lt;p&gt;This post is not about testing techniques. There is plenty of information about this topic out there, and I feel that repeating the same things would be redundant. If you want to learn how to write automated tests properly, go and read Uncle Bob, Martin Fowler, Kent Beck, Sandro Mancuso and some others. They&amp;rsquo;ve been testing for decades and share their knowledge in books, videos and articles. Go and read/watch them!&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>MVVM with Data Binding on Android</title>
+      <link>http://localhost:33523/mvvm-with-data-binding-on-android/</link>
+      <pubDate>Sat, 13 Jun 2015 12:34:29 +0000</pubDate>
+       <guid isPermaLink="false">http://srodrigo.me/?p=20</guid> 
+      <description>&lt;p&gt;Now that Google has -finally- started working on a &lt;a href=&#34;https://developer.android.com/tools/data-binding/guide.html&#34;&gt;Data Binding engine&lt;/a&gt;, it&amp;rsquo;s time for me to start changing the way I use the Presentation Model pattern.&lt;/p&gt;
+&lt;h2 id=&#34;why-use-presentation-model&#34;&gt;Why use Presentation Model?&lt;/h2&gt;
+&lt;p&gt;It&amp;rsquo;s been talked a lot about this pattern, so I&amp;rsquo;m not going to re-explain the wheel. You can find useful references &lt;a href=&#34;http://martinfowler.com/eaaDev/PresentationModel.html&#34;&gt;here&lt;/a&gt;, &lt;a href=&#34;https://msdn.microsoft.com/en-us/library/ff921080.aspx&#34;&gt;here&lt;/a&gt;, &lt;a href=&#34;http://martinfowler.com/eaaDev/PassiveScreen.html&#34;&gt;here&lt;/a&gt; and &lt;a href=&#34;https://msdn.microsoft.com/en-us/magazine/dd419663.aspx&#34;&gt;here&lt;/a&gt;. Very briefly, the main motivations to use this pattern are:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Moves the presentation logic into specific components. This is specially important on Android, where views (Activities and Fragments, in our case) can get quite large.&lt;/li&gt;
+&lt;li&gt;Improves testability and reusability, as controllers (Presenters or ViewModels) can be written in pure Java.&lt;/li&gt;
+&lt;li&gt;Decouples the model from the view, so our business logic is completely independent.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;why-model-view-viewmodel&#34;&gt;Why Model View ViewModel?&lt;/h2&gt;
+&lt;p&gt;I have been using MVP (and therefore Presenters) for about a year. It&amp;rsquo;s been great, as my code became more testable, and my activities/fragments got smaller. You can have a look at this &lt;a href=&#34;https://github.com/PaNaVTEC/Clean-Contacts&#34;&gt;gist&lt;/a&gt; by &lt;a href=&#34;https://twitter.com/PaNaVTEC&#34;&gt;Christian Panadero&lt;/a&gt; to get an idea about how I and others use the Presentation Model with Passive View. But I still find that there is one more step forward: the MVVM pattern.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Hi everyone</title>
+      <link>http://localhost:33523/hi-everyone/</link>
+      <pubDate>Fri, 12 Jun 2015 18:46:08 +0000</pubDate>
+       <guid isPermaLink="false">http://srodrigo.me/?p=64</guid> 
+      <description>&lt;p&gt;This is the first post of my blog. I&amp;rsquo;m a software developer from Valencia (Spain). I almost like all kinds of programming, specially videogames/mobile programming. I&amp;rsquo;m currently focused on Android. I hope you will enjoy my posts!&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

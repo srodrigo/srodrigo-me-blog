@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Scala on The Programming Corner</title>
+    <link>http://localhost:33523/categories/scala/</link>
+    <description>Recent content in Scala on The Programming Corner</description>
+    <generator>Hugo</generator>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 18 Oct 2016 08:31:03 +0000</lastBuildDate>
+    <atom:link href="http://localhost:33523/categories/scala/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Setting up Scala on Android</title>
+      <link>http://localhost:33523/setting-up-scala-on-android/</link>
+      <pubDate>Tue, 18 Oct 2016 08:31:03 +0000</pubDate>
+       <guid isPermaLink="false">http://srodrigo.me/?p=196</guid> 
+      <description>&lt;p&gt;Scala can be used to build Android applications, as an alternative to Java or Kotlin. Unlike them, setting up an Android project in Scala with SBT is not straightforward, and can give us some headaches to get it right. To show how this can be done, we are going to create new project template using the Android SDK Plugin for SBT.&lt;/p&gt;
+&lt;h2 id=&#34;required-tools&#34;&gt;Required tools&lt;/h2&gt;
+&lt;p&gt;In order to develop Android apps in Scala, you need a minimum set of tools: &lt;a href=&#34;http://www.scala-sbt.org/&#34;&gt;Homebrew&lt;/a&gt; and &lt;a href=&#34;https://developer.android.com/studio/index.html&#34;&gt;Android SDK&lt;/a&gt;.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

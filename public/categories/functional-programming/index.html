@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en" dir="auto" data-theme="auto">
+
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=33523&amp;path=livereload" data-no-instant defer></script><meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="robots" content="noindex, nofollow">
+<title>Functional-Programming | The Programming Corner</title>
+<meta name="keywords" content="">
+<meta name="description" content="Sergio Rodrigo">
+<meta name="author" content="">
+<link rel="canonical" href="http://localhost:33523/categories/functional-programming/">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.4c9741be0343600f14d5886dc8c02495dd964671dd5db66c61c36d0d56fcb253.css" integrity="sha256-TJdBvgNDYA8U1YhtyMAkld2WRnHdXbZsYcNtDVb8slM=" rel="preload stylesheet" as="style">
+<link rel="icon" href="http://localhost:33523/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="http://localhost:33523/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="http://localhost:33523/favicon-32x32.png">
+<link rel="apple-touch-icon" href="http://localhost:33523/apple-touch-icon.png">
+<link rel="mask-icon" href="http://localhost:33523/safari-pinned-tab.svg">
+<meta name="theme-color" content="#2e2e33">
+<meta name="msapplication-TileColor" content="#2e2e33">
+<link rel="alternate" type="application/rss+xml" href="http://localhost:33523/categories/functional-programming/feed.xml" title="rss">
+<link rel="alternate" hreflang="en" href="http://localhost:33523/categories/functional-programming/">
+<noscript>
+    <style>
+        #theme-toggle,
+        .top-link {
+            display: none;
+        }
+
+    </style>
+    <style>
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --theme: rgb(29, 30, 32);
+                --entry: rgb(46, 46, 51);
+                --primary: rgb(218, 218, 219);
+                --secondary: rgb(155, 156, 157);
+                --tertiary: rgb(65, 66, 68);
+                --content: rgb(196, 196, 197);
+                --code-block-bg: rgb(46, 46, 51);
+                --code-bg: rgb(55, 56, 62);
+                --border: rgb(51, 51, 51);
+                color-scheme: dark;
+            }
+
+            .list {
+                background: var(--theme);
+            }
+
+            .toc {
+                background: var(--entry);
+            }
+        }
+
+        @media (prefers-color-scheme: light) {
+            .list::-webkit-scrollbar-thumb {
+                border-color: var(--code-bg);
+            }
+        }
+
+    </style>
+</noscript>
+<script>
+    if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.querySelector("html").dataset.theme = 'dark';
+    } else {
+        document.querySelector("html").dataset.theme = 'light';
+    }
+
+</script><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend&display=swap" rel="stylesheet">
+
+</head>
+<body class="list" id="top">
+    <header class="header">
+    <nav class="nav">
+        <div class="logo">
+            <a href="http://localhost:33523/" accesskey="h" title="The Programming Corner (Alt + H)">The Programming Corner</a>
+            <div class="logo-switches">
+            </div>
+        </div>
+        <ul id="menu">
+        </ul>
+    </nav>
+</header>
+<main class="main"> 
+<header class="page-header"><div class="breadcrumbs"><a href="http://localhost:33523/">Home</a>&nbsp;»&nbsp;<a href="http://localhost:33523/categories/">Categories</a></div>
+  <h1>
+    Functional-Programming
+  </h1>
+</header>
+
+<article class="post-entry tag-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Lambda Calculus in Clojure (Part 2)
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>In Part 1, we built a boolean algebra using Church Encoding. In this post, we are going to reuse some of the previous work to build a similar algebra, this time for numerals.
+Church numerals In the algebra we built in the previous post, Church booleans were encoded using higher-order functions. The way Church numerals are represented is similar: given a number n and a function f, the Church numeral of n is the number of times f encapsulates n. For example, for n = 3, the function f encapsulates n three times:
+...</p>
+  </div>
+  <footer class="entry-footer"><span title='2018-01-24 19:04:22 +0000 GMT'>January 24, 2018</span>&nbsp;·&nbsp;<span>7 min</span>&nbsp;·&nbsp;<span>srodrigo</span></footer>
+  <a class="entry-link" aria-label="post link to Lambda Calculus in Clojure (Part 2)" href="http://localhost:33523/lambda-calculus-in-clojure-part-2/"></a>
+</article>
+
+<article class="post-entry tag-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Lambda Calculus in Clojure (Part 1)
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Lambda Calculus is the smallest programming language. As we saw on my previous post, the only building blocks available are functions, variables and expressions. There are no built-in primitive values or operations. How can we then solve real-world problems using Lambda Calculus?
+In this post, we are going to create a set of building blocks, using lambda expressions, to calculate boolean expressions. For this, we are going to use Clojure, which is a dynamic functional language based on Lambda Calculus.
+...</p>
+  </div>
+  <footer class="entry-footer"><span title='2017-12-14 18:05:39 +0000 GMT'>December 14, 2017</span>&nbsp;·&nbsp;<span>6 min</span>&nbsp;·&nbsp;<span>srodrigo</span></footer>
+  <a class="entry-link" aria-label="post link to Lambda Calculus in Clojure (Part 1)" href="http://localhost:33523/lambda-calculus-in-clojure-part-1/"></a>
+</article>
+
+<article class="post-entry tag-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Lambda Calculus for mortal developers
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Lambda Calculus for mortal developers Lambda Calculus sounds like an arcane term that only functional programming wizards can understand. Nothing could be further from the truth. We use Lambda Calculus everyday when we program. It is the most reducible form of all Functional Programming languages; the primitive building block of Functional Programming.
+The atoms of Lambda Calculus Lambda Calculus is based on three basic building blocks: expressions, variables and functions, which are combined to form other expressions.
+...</p>
+  </div>
+  <footer class="entry-footer"><span title='2017-11-09 17:00:49 +0000 GMT'>November 9, 2017</span>&nbsp;·&nbsp;<span>7 min</span>&nbsp;·&nbsp;<span>srodrigo</span></footer>
+  <a class="entry-link" aria-label="post link to Lambda Calculus for mortal developers" href="http://localhost:33523/lambda-calculus-for-mortal-developers/"></a>
+</article>
+    </main>
+    
+<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
+        <path d="M12 6H0l6-6z" />
+    </svg>
+</a>
+
+<script>
+    let menu = document.getElementById('menu');
+    if (menu) {
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
+        }
+        
+        menu.onscroll = function () {
+            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        }
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+            var id = this.getAttribute("href").substr(1);
+            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                    behavior: "smooth"
+                });
+            } else {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+            }
+            if (id === "top") {
+                history.replaceState(null, null, " ");
+            } else {
+                history.pushState(null, null, `#${id}`);
+            }
+        });
+    });
+
+</script>
+<script>
+    var mybutton = document.getElementById("top-link");
+    window.onscroll = function () {
+        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
+            mybutton.style.visibility = "visible";
+            mybutton.style.opacity = "1";
+        } else {
+            mybutton.style.visibility = "hidden";
+            mybutton.style.opacity = "0";
+        }
+    };
+
+</script>
+</body>
+
+</html>

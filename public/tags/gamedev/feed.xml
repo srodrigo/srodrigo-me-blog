@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Gamedev on The Programming Corner</title>
+    <link>http://localhost:33523/tags/gamedev/</link>
+    <description>Recent content in Gamedev on The Programming Corner</description>
+    <generator>Hugo</generator>
+    <language>en-GB</language>
+    <lastBuildDate>Thu, 24 Sep 2020 19:15:40 +0000</lastBuildDate>
+    <atom:link href="http://localhost:33523/tags/gamedev/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>One game a week #1</title>
+      <link>http://localhost:33523/one-game-a-week-1/</link>
+      <pubDate>Thu, 24 Sep 2020 19:15:40 +0000</pubDate>
+       <guid isPermaLink="false">http://srodrigo.me/?p=468</guid> 
+      <description>&lt;p&gt;I finished my first game jam. For real. This was my… fourth or fifth attempt to participate in a game jam. Previously, I would quit if I didn’t like the theme, or if I got something going on that didn’t let me focus on the game jam. I would also overscope, then quit as there was no way I could finish something on time. This was all wrong, as the whole point of a game jam is to have fun and learn. But, this time, I did it.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Designing my first video game</title>
+      <link>http://localhost:33523/designing-my-first-video-game/</link>
+      <pubDate>Mon, 28 Jan 2019 15:30:07 +0000</pubDate>
+       <guid isPermaLink="false">http://srodrigo.me/?p=353</guid> 
+      <description>&lt;h2 id=&#34;introduction&#34;&gt;Introduction&lt;/h2&gt;
+&lt;p&gt;Finally, after years of playing around with game development and making prototypes and unfinished games, I started making a real game that I will release in a couple of weeks. I wanted to explain what’s the design process I followed.Prior to this one, I started another game a few months ago. It requires a lot of hand-crafted content to make it a viable game, and I felt that it would take me too long for a first game, so I decided to park it and start again, much smaller.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Choosing my game development tech</title>
+      <link>http://localhost:33523/choosing-my-game-development-tech/</link>
+      <pubDate>Fri, 11 Jan 2019 13:00:32 +0000</pubDate>
+       <guid isPermaLink="false">http://srodrigo.me/?p=343</guid> 
+      <description>&lt;h2 id=&#34;introduction&#34;&gt;Introduction&lt;/h2&gt;
+&lt;p&gt;As I went &lt;a href=&#34;http://localhost:33523/getting-into-game-development/&#34;&gt;full-time into game development recently&lt;/a&gt;, I started having a more serious look into game development tools. I already spent some time at the beginning of the year, and tried game engines such as Unity or Godot, and frameworks such as love2d. But now that I’m going all in, I needed to do a proper research to decide what tool suits me better.&lt;/p&gt;
+&lt;h2 id=&#34;requirements&#34;&gt;Requirements&lt;/h2&gt;
+&lt;p&gt;Before studying the tools available, I had to make sure I had a clear idea about what my requirements are. This is not a easy task, as you cool potentially need anything, depending on the next game you are going to make. I’m going to focus on 2D games, as I like them more than 3D ones, and are also easier to make (which is appreciated when you work solo or in a small team). Given this, I tried to constraint myself to the following:&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The 4 pillars of game development</title>
+      <link>http://localhost:33523/the-4-pillars-of-game-development/</link>
+      <pubDate>Mon, 10 Dec 2018 14:45:25 +0000</pubDate>
+       <guid isPermaLink="false">http://srodrigo.me/?p=337</guid> 
+      <description>&lt;p&gt;Making a video game involves combining very different disciplines together, varying from arts to technology. As if we had a palette and an empty canvas, we take some parts of each one, mix them together, and create a game. All of these areas are important. Even if some games minimise the use of some of them, the most acclaimed games usually shine at all of them.Each of these disciplines can take a decade or longer to get good at them, and a whole life to master. So, it is quite common to find people specialising in one, or even just in a subarea.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>My favourite excuses for not getting started in game development</title>
+      <link>http://localhost:33523/my-favourite-excuses-for-not-getting-started-in-game-development/</link>
+      <pubDate>Mon, 26 Nov 2018 13:00:02 +0000</pubDate>
+       <guid isPermaLink="false">http://srodrigo.me/?p=317</guid> 
+      <description>&lt;p&gt;I have been thinking about some of the most common excuses people (including me) make for not getting started in game development. Even having some truth behind, all of them can be easily countered. The excuses below are focused on indie development, although some of them also apply to pursuing a career at a games studio.I’m sure there are more, but here are my favourite ones:&lt;/p&gt;
+&lt;h3 id=&#34;i-dont-know-where-to-start&#34;&gt;I don’t know where to start&lt;/h3&gt;
+&lt;p&gt;This could have been a valid excuse 20 years ago (well, those 3 1/4 disks attached to computer magazines..), but today we just need to search on Google and dozens solutions appear in front of your us within seconds. We live in the information overload era, so this excuse is trivial to beat.Anyway, here are a couple of resources to get started: &lt;a href=&#34;https://www.reddit.com/r/gamedev/wiki/getting_started/&#34;&gt;https://www.reddit.com/r/gamedev/wiki/getting_started/&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Getting into game development</title>
+      <link>http://localhost:33523/getting-into-game-development/</link>
+      <pubDate>Wed, 14 Nov 2018 10:15:06 +0000</pubDate>
+       <guid isPermaLink="false">http://srodrigo.me/?p=304</guid> 
+      <description>&lt;p&gt;After quitting my job at Codurance to work on my own projects, and considering different options, I decided to finally get into indie game development.&lt;/p&gt;
+&lt;h3 id=&#34;wait-what-about-the-famous-indiepocalypse&#34;&gt;Wait, what about the famous indiepocalypse?&lt;/h3&gt;
+&lt;p&gt;I know. The market is crowded, there&amp;rsquo;s lots of shovelware and discoverability is a problem. Indies make peanuts in average. All looks terrible. But, let&amp;rsquo;s look at the past, when has game development been easy?&lt;/p&gt;
+&lt;p&gt;Discoverability problems? Yeah, tell those folks how had to sell their games in magazines.
+Overcrowded market with clones? Sure, as it happened a few decades ago with arcade machines cloning Pong.
+Most indies making little money? True, yet this is no news really.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Categories on The Programming Corner</title>
+    <link>http://localhost:33523/categories/</link>
+    <description>Recent content in Categories on The Programming Corner</description>
+    <generator>Hugo</generator>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 11 Jan 2022 15:00:56 +0000</lastBuildDate>
+    <atom:link href="http://localhost:33523/categories/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Javascript</title>
+      <link>http://localhost:33523/categories/javascript/</link>
+      <pubDate>Tue, 11 Jan 2022 15:00:56 +0000</pubDate>
+       <guid isPermaLink="false">http://localhost:33523/categories/javascript/</guid> 
+      <description></description>
+    </item>
+    <item>
+      <title>Practices</title>
+      <link>http://localhost:33523/categories/practices/</link>
+      <pubDate>Tue, 11 Jan 2022 15:00:56 +0000</pubDate>
+       <guid isPermaLink="false">http://localhost:33523/categories/practices/</guid> 
+      <description></description>
+    </item>
+    <item>
+      <title>React</title>
+      <link>http://localhost:33523/categories/react/</link>
+      <pubDate>Tue, 11 Jan 2022 15:00:56 +0000</pubDate>
+       <guid isPermaLink="false">http://localhost:33523/categories/react/</guid> 
+      <description></description>
+    </item>
+    <item>
+      <title>Testing</title>
+      <link>http://localhost:33523/categories/testing/</link>
+      <pubDate>Tue, 11 Jan 2022 15:00:56 +0000</pubDate>
+       <guid isPermaLink="false">http://localhost:33523/categories/testing/</guid> 
+      <description></description>
+    </item>
+    <item>
+      <title>Gamedev</title>
+      <link>http://localhost:33523/categories/gamedev/</link>
+      <pubDate>Thu, 24 Sep 2020 19:15:40 +0000</pubDate>
+       <guid isPermaLink="false">http://localhost:33523/categories/gamedev/</guid> 
+      <description></description>
+    </item>
+    <item>
+      <title>Functional-Programming</title>
+      <link>http://localhost:33523/categories/functional-programming/</link>
+      <pubDate>Wed, 24 Jan 2018 19:04:22 +0000</pubDate>
+       <guid isPermaLink="false">http://localhost:33523/categories/functional-programming/</guid> 
+      <description></description>
+    </item>
+    <item>
+      <title>Machine-Learning</title>
+      <link>http://localhost:33523/categories/machine-learning/</link>
+      <pubDate>Tue, 21 Nov 2017 09:48:26 +0000</pubDate>
+       <guid isPermaLink="false">http://localhost:33523/categories/machine-learning/</guid> 
+      <description></description>
+    </item>
+    <item>
+      <title>Android</title>
+      <link>http://localhost:33523/categories/android/</link>
+      <pubDate>Tue, 18 Oct 2016 08:31:03 +0000</pubDate>
+       <guid isPermaLink="false">http://localhost:33523/categories/android/</guid> 
+      <description></description>
+    </item>
+    <item>
+      <title>Scala</title>
+      <link>http://localhost:33523/categories/scala/</link>
+      <pubDate>Tue, 18 Oct 2016 08:31:03 +0000</pubDate>
+       <guid isPermaLink="false">http://localhost:33523/categories/scala/</guid> 
+      <description></description>
+    </item>
+    <item>
+      <title>Craftmanship</title>
+      <link>http://localhost:33523/categories/craftmanship/</link>
+      <pubDate>Mon, 11 Jul 2016 13:41:52 +0000</pubDate>
+       <guid isPermaLink="false">http://localhost:33523/categories/craftmanship/</guid> 
+      <description></description>
+    </item>
+    <item>
+      <title>Uncategorized</title>
+      <link>http://localhost:33523/categories/uncategorized/</link>
+      <pubDate>Fri, 12 Jun 2015 18:46:08 +0000</pubDate>
+       <guid isPermaLink="false">http://localhost:33523/categories/uncategorized/</guid> 
+      <description></description>
+    </item>
+  </channel>
+</rss>

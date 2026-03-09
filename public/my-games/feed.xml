@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>My Games on The Programming Corner</title>
+    <link>http://localhost:33523/my-games/</link>
+    <description>Recent content in My Games on The Programming Corner</description>
+    <generator>Hugo</generator>
+    <language>en-GB</language>
+    <lastBuildDate>Mon, 08 Apr 2019 09:07:46 +0000</lastBuildDate>
+    <atom:link href="http://localhost:33523/my-games/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Mazes &amp; Stars</title>
+      <link>http://localhost:33523/my-games/mazes-and-stars/</link>
+      <pubDate>Mon, 08 Apr 2019 09:07:46 +0000</pubDate>
+       <guid isPermaLink="false">http://srodrigo.me/?page_id=375</guid> 
+      <description>&lt;p&gt;&lt;a href=&#34;http://localhost:33523/my-games/mazes-and-stars/privacy-policy/&#34;&gt;Privacy Policy&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;http://localhost:33523/my-games/mazes-and-stars/terms-and-conditions/&#34;&gt;Terms &amp;amp; Condtions&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

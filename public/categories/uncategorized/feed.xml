@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Uncategorized on The Programming Corner</title>
+    <link>http://localhost:33523/categories/uncategorized/</link>
+    <description>Recent content in Uncategorized on The Programming Corner</description>
+    <generator>Hugo</generator>
+    <language>en-GB</language>
+    <lastBuildDate>Fri, 12 Jun 2015 18:46:08 +0000</lastBuildDate>
+    <atom:link href="http://localhost:33523/categories/uncategorized/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hi everyone</title>
+      <link>http://localhost:33523/hi-everyone/</link>
+      <pubDate>Fri, 12 Jun 2015 18:46:08 +0000</pubDate>
+       <guid isPermaLink="false">http://srodrigo.me/?p=64</guid> 
+      <description>&lt;p&gt;This is the first post of my blog. I&amp;rsquo;m a software developer from Valencia (Spain). I almost like all kinds of programming, specially videogames/mobile programming. I&amp;rsquo;m currently focused on Android. I hope you will enjoy my posts!&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

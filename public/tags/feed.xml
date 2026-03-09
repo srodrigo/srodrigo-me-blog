@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Tags on The Programming Corner</title>
+    <link>http://localhost:33523/tags/</link>
+    <description>Recent content in Tags on The Programming Corner</description>
+    <generator>Hugo</generator>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 11 Jan 2022 15:00:56 +0000</lastBuildDate>
+    <atom:link href="http://localhost:33523/tags/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Javascript</title>
+      <link>http://localhost:33523/tags/javascript/</link>
+      <pubDate>Tue, 11 Jan 2022 15:00:56 +0000</pubDate>
+       <guid isPermaLink="false">http://localhost:33523/tags/javascript/</guid> 
+      <description></description>
+    </item>
+    <item>
+      <title>React</title>
+      <link>http://localhost:33523/tags/react/</link>
+      <pubDate>Tue, 11 Jan 2022 15:00:56 +0000</pubDate>
+       <guid isPermaLink="false">http://localhost:33523/tags/react/</guid> 
+      <description></description>
+    </item>
+    <item>
+      <title>Gamedev</title>
+      <link>http://localhost:33523/tags/gamedev/</link>
+      <pubDate>Thu, 24 Sep 2020 19:15:40 +0000</pubDate>
+       <guid isPermaLink="false">http://localhost:33523/tags/gamedev/</guid> 
+      <description></description>
+    </item>
+    <item>
+      <title>Android</title>
+      <link>http://localhost:33523/tags/android/</link>
+      <pubDate>Sat, 13 Jun 2015 12:34:29 +0000</pubDate>
+       <guid isPermaLink="false">http://localhost:33523/tags/android/</guid> 
+      <description></description>
+    </item>
+    <item>
+      <title>Architecture</title>
+      <link>http://localhost:33523/tags/architecture/</link>
+      <pubDate>Sat, 13 Jun 2015 12:34:29 +0000</pubDate>
+       <guid isPermaLink="false">http://localhost:33523/tags/architecture/</guid> 
+      <description></description>
+    </item>
+  </channel>
+</rss>

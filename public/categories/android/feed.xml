@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Android on The Programming Corner</title>
+    <link>http://localhost:33523/categories/android/</link>
+    <description>Recent content in Android on The Programming Corner</description>
+    <generator>Hugo</generator>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 18 Oct 2016 08:31:03 +0000</lastBuildDate>
+    <atom:link href="http://localhost:33523/categories/android/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Setting up Scala on Android</title>
+      <link>http://localhost:33523/setting-up-scala-on-android/</link>
+      <pubDate>Tue, 18 Oct 2016 08:31:03 +0000</pubDate>
+       <guid isPermaLink="false">http://srodrigo.me/?p=196</guid> 
+      <description>&lt;p&gt;Scala can be used to build Android applications, as an alternative to Java or Kotlin. Unlike them, setting up an Android project in Scala with SBT is not straightforward, and can give us some headaches to get it right. To show how this can be done, we are going to create new project template using the Android SDK Plugin for SBT.&lt;/p&gt;
+&lt;h2 id=&#34;required-tools&#34;&gt;Required tools&lt;/h2&gt;
+&lt;p&gt;In order to develop Android apps in Scala, you need a minimum set of tools: &lt;a href=&#34;http://www.scala-sbt.org/&#34;&gt;Homebrew&lt;/a&gt; and &lt;a href=&#34;https://developer.android.com/studio/index.html&#34;&gt;Android SDK&lt;/a&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>MVVM with Data Binding on Android</title>
+      <link>http://localhost:33523/mvvm-with-data-binding-on-android/</link>
+      <pubDate>Sat, 13 Jun 2015 12:34:29 +0000</pubDate>
+       <guid isPermaLink="false">http://srodrigo.me/?p=20</guid> 
+      <description>&lt;p&gt;Now that Google has -finally- started working on a &lt;a href=&#34;https://developer.android.com/tools/data-binding/guide.html&#34;&gt;Data Binding engine&lt;/a&gt;, it&amp;rsquo;s time for me to start changing the way I use the Presentation Model pattern.&lt;/p&gt;
+&lt;h2 id=&#34;why-use-presentation-model&#34;&gt;Why use Presentation Model?&lt;/h2&gt;
+&lt;p&gt;It&amp;rsquo;s been talked a lot about this pattern, so I&amp;rsquo;m not going to re-explain the wheel. You can find useful references &lt;a href=&#34;http://martinfowler.com/eaaDev/PresentationModel.html&#34;&gt;here&lt;/a&gt;, &lt;a href=&#34;https://msdn.microsoft.com/en-us/library/ff921080.aspx&#34;&gt;here&lt;/a&gt;, &lt;a href=&#34;http://martinfowler.com/eaaDev/PassiveScreen.html&#34;&gt;here&lt;/a&gt; and &lt;a href=&#34;https://msdn.microsoft.com/en-us/magazine/dd419663.aspx&#34;&gt;here&lt;/a&gt;. Very briefly, the main motivations to use this pattern are:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Moves the presentation logic into specific components. This is specially important on Android, where views (Activities and Fragments, in our case) can get quite large.&lt;/li&gt;
+&lt;li&gt;Improves testability and reusability, as controllers (Presenters or ViewModels) can be written in pure Java.&lt;/li&gt;
+&lt;li&gt;Decouples the model from the view, so our business logic is completely independent.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;why-model-view-viewmodel&#34;&gt;Why Model View ViewModel?&lt;/h2&gt;
+&lt;p&gt;I have been using MVP (and therefore Presenters) for about a year. It&amp;rsquo;s been great, as my code became more testable, and my activities/fragments got smaller. You can have a look at this &lt;a href=&#34;https://github.com/PaNaVTEC/Clean-Contacts&#34;&gt;gist&lt;/a&gt; by &lt;a href=&#34;https://twitter.com/PaNaVTEC&#34;&gt;Christian Panadero&lt;/a&gt; to get an idea about how I and others use the Presentation Model with Passive View. But I still find that there is one more step forward: the MVVM pattern.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

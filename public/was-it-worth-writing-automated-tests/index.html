@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en" dir="auto" data-theme="auto">
+
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=33523&amp;path=livereload" data-no-instant defer></script><meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="robots" content="noindex, nofollow">
+<title>Was it worth writing automated tests? | The Programming Corner</title>
+<meta name="keywords" content="">
+<meta name="description" content="This post is not about testing techniques. There is plenty of information about this topic out there, and I feel that repeating the same things would be redundant. If you want to learn how to write automated tests properly, go and read Uncle Bob, Martin Fowler, Kent Beck, Sandro Mancuso and some others. They&rsquo;ve been testing for decades and share their knowledge in books, videos and articles. Go and read/watch them!">
+<meta name="author" content="srodrigo">
+<link rel="canonical" href="http://localhost:33523/was-it-worth-writing-automated-tests/">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.4c9741be0343600f14d5886dc8c02495dd964671dd5db66c61c36d0d56fcb253.css" integrity="sha256-TJdBvgNDYA8U1YhtyMAkld2WRnHdXbZsYcNtDVb8slM=" rel="preload stylesheet" as="style">
+<link rel="icon" href="http://localhost:33523/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="http://localhost:33523/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="http://localhost:33523/favicon-32x32.png">
+<link rel="apple-touch-icon" href="http://localhost:33523/apple-touch-icon.png">
+<link rel="mask-icon" href="http://localhost:33523/safari-pinned-tab.svg">
+<meta name="theme-color" content="#2e2e33">
+<meta name="msapplication-TileColor" content="#2e2e33">
+<link rel="alternate" hreflang="en" href="http://localhost:33523/was-it-worth-writing-automated-tests/">
+<noscript>
+    <style>
+        #theme-toggle,
+        .top-link {
+            display: none;
+        }
+
+    </style>
+    <style>
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --theme: rgb(29, 30, 32);
+                --entry: rgb(46, 46, 51);
+                --primary: rgb(218, 218, 219);
+                --secondary: rgb(155, 156, 157);
+                --tertiary: rgb(65, 66, 68);
+                --content: rgb(196, 196, 197);
+                --code-block-bg: rgb(46, 46, 51);
+                --code-bg: rgb(55, 56, 62);
+                --border: rgb(51, 51, 51);
+                color-scheme: dark;
+            }
+
+            .list {
+                background: var(--theme);
+            }
+
+            .toc {
+                background: var(--entry);
+            }
+        }
+
+        @media (prefers-color-scheme: light) {
+            .list::-webkit-scrollbar-thumb {
+                border-color: var(--code-bg);
+            }
+        }
+
+    </style>
+</noscript>
+<script>
+    if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.querySelector("html").dataset.theme = 'dark';
+    } else {
+        document.querySelector("html").dataset.theme = 'light';
+    }
+
+</script><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend&display=swap" rel="stylesheet">
+
+</head>
+<body id="top">
+    <header class="header">
+    <nav class="nav">
+        <div class="logo">
+            <a href="http://localhost:33523/" accesskey="h" title="The Programming Corner (Alt + H)">The Programming Corner</a>
+            <div class="logo-switches">
+            </div>
+        </div>
+        <ul id="menu">
+        </ul>
+    </nav>
+</header>
+<main class="main">
+
+<article class="post-single">
+  <header class="post-header">
+    <div class="breadcrumbs"><a href="http://localhost:33523/">Home</a>&nbsp;»&nbsp;<a href="http://localhost:33523/posts/">Posts</a></div>
+    <h1 class="post-title entry-hint-parent">
+      Was it worth writing automated tests?
+    </h1>
+    <div class="post-meta"><span title='2015-12-21 19:17:41 +0000 GMT'>December 21, 2015</span>&nbsp;·&nbsp;<span>11 min</span>&nbsp;·&nbsp;<span>srodrigo</span>
+
+</div>
+  </header> 
+  <div class="post-content"><p>This post is not about testing techniques. There is plenty of information about this topic out there, and I feel that repeating the same things would be redundant. If you want to learn how to write automated tests properly, go and read Uncle Bob, Martin Fowler, Kent Beck, Sandro Mancuso and some others. They&rsquo;ve been testing for decades and share their knowledge in books, videos and articles. Go and read/watch them!</p>
+<h3 id="so-what-is-the-point">So&hellip; what is the point?<a hidden class="anchor" aria-hidden="true" href="#so-what-is-the-point">#</a></h3>
+<p>If I don&rsquo;t want to bore you with theory and code, what is this post about then? I thought it would be more interesting to share my own experience writing (and not writing) automated tests, as this is about real cases and it may be a motivation for some of the ones who aren&rsquo;t convinced yet. Some of them won&rsquo;t be ever convinced, but we must try anyway and get more people into the professionalism path; even if it&rsquo;s just one person, that will make your profession and our world better.</p>
+<h3 id="did-you-say-manual-testing-is-quicker">Did you say manual testing is quicker?<a hidden class="anchor" aria-hidden="true" href="#did-you-say-manual-testing-is-quicker">#</a></h3>
+<p>I once worked on a project that took about 1 day of focused work to be manually tested (and not even all the possible paths, that would have taken several days). Imagine that project had 0 tests and the code was also a big mess. How could you make any changes with confidence to fix that mess? Would you manually test a module for hours just because there&rsquo;s nothing that does it for you in milliseconds or seconds? How would you add new features and sleep well if you don&rsquo;t know whether that new code has broken existing functionality without spending hours of days testing by hand?</p>
+<p>I wish I had had the knowledge to write at least some acceptance tests to get some confidence when I was working on this project, instead of spending hours clicking with the mouse and being worried about fixing that horrible code. The best thing I could archive at that moment was to write some &ldquo;tests&rdquo; on a Main class, with if &ldquo;assertions&rdquo; (God save us..) and log the failures on a critical functionality. No JUnit or similar, but still better than nothing. Testing was already trying to get out of my head somehow, even if I didn&rsquo;t know the right tools yet.</p>
+<h3 id="even-the-smallest-thing-can-make-the-difference">Even the smallest thing can make the difference<a hidden class="anchor" aria-hidden="true" href="#even-the-smallest-thing-can-make-the-difference">#</a></h3>
+<p>On a recent project, I had to refactor a prototype with no structure at all. The functionality consisted of reading a JSON file, perform some updates and display the data, but the business logic needed to be pulled out, and also the persistence of new objects was not implemented. I decided to write some integration tests (one at a time) before starting the refactoring to create the persistence layer. Just 7 tests on a single class (the one that was going to encapsulate the persistence for that kind of objects) helped me catch bugs, not only during the refactoring phase, bug also when adding the missing persistence later.</p>
+<p>Even testing a throw-away persistence class saved me the day, and that throw-away implementation lasted for months (and speeded up the development) until we finally needed to switch to a proper database. Writing those few integration tests definitely saved me more time (and pain) than debugging.</p>
+<p>So here we have an interesting dilema: my persistence class was an in-disk implementation and was supposed to be replaced later; would you had not tested it just because you knew you were going to delete it in a few months? I hope not, I think that would have been a big mistake in form of bugs and debugging time.</p>
+<h3 id="the-synchronization-hell">The synchronization hell<a hidden class="anchor" aria-hidden="true" href="#the-synchronization-hell">#</a></h3>
+<p>One of my favorites projects was an Android application that allowed users create and modify content offline, and then synchronize with the server. Maybe that server has new updates on the same entities (you could open a session on a different device and update the content), so versioning was required. Also, if you are using a database (SQLite on Android, which is relational), you need to keep track of the database primary keys and also update, in some cases, the external keys created by the server, which are in fact the ones that matter in terms of domain. So you need to search sometimes by the primary key, and some times by the domain key. Putting all together, this is always a bit complex, or at least requires developers to be careful and methodical.</p>
+<p>We implemented a good architecture, which encapsulated the data and the synchronization party, but that only isolated the complexity of a functionality that needs a special care from developers to get it right. The deadline was more than tight and we &ldquo;didn&rsquo;t have the time&rdquo; to investigate how to write integration tests on Android. I wrote some unit tests for the business logic, but most of the problems were in the data layer. The result? HOURS AND HOURS of three developers debugging the bugs (did you say writing the tests was expensive?), sometimes even making queries to the database from the debugger (at least we where using an ORM and didn&rsquo;t have to write SQL&hellip;). The worse part wasn&rsquo;t that, but seeing old bugs coming back when making more changes to fix or add other features. The feeling was a never-ending loop where the damn bugs in the data layer never went away. That simply drained out our energy.</p>
+<p>I take this personally, as I think it was my fault not to draw a red line and do the work needed to be done in order to build the functionality <strong>incrementally and safely</strong>. I failed to force myself and the team to step back and rely on engineering instead of on rushing and become the heroes to save maybe 1 day in an unrealistic schedule. I&rsquo;m 100% sure we all would have saved more time (I&rsquo;m going to leave the stress out of the game) than the time we spent swearing and using the debugger. I still regret, but I learned the lesson.</p>
+<h3 id="device-fragmentation">Device fragmentation<a hidden class="anchor" aria-hidden="true" href="#device-fragmentation">#</a></h3>
+<p>Manual testing is really expensive specially when you have to test on multiple devices. I&rsquo;m talking about Android (which suffers the fragmentation problem), although this post is not focused on a particular platform, but it&rsquo;s a clear and common case nowadays. You need to check that the integration with the framework works, as sometimes the same code doesn&rsquo;t work on different devices.</p>
+<p>Let&rsquo;s try some maths on Android:</p>
+<p>A project takes 16 hours to be fully tested by hand. The number of Android versions you want to support is 8 (from API 16 to API 23, which is quite common). That makes 16 * 8 = <strong>128</strong> <strong>hours</strong>. And this testing needs to be done frequently, at least once every release (this is quite low in my opinion, but to simplify the example), so multiply 128 hours by the number of releases per year, and also by the number of years you expect the product to be alive. This could be even more complicated if you add RAM memory constraints to the equation. And, not matter what requirements and constraints you have to apply to calculate the effort, that number is going to grow as you add more and more features. Do you still think that manual testing is cheaper than writing integration tests?</p>
+<p>This example could be extrapolated to Web Apps, where different browsers could run JavaScript in different ways, or other kind of platforms. I once worked at a company that started to hire more Support and QA people instead of hiring more developers to increase the test coverage. The result was more bugs, more customers complaining and more money spent on salaries for Support people to lead with customer complains and QA people to do manual test. And this was a never-ending loop. Does this really make any sense?</p>
+<h3 id="your-manager-is-not-your-priest">Your manager is not your priest<a hidden class="anchor" aria-hidden="true" href="#your-manager-is-not-your-priest">#</a></h3>
+<p>Unless they were really good developers in the past and understand what are you talking about, don&rsquo;t tell them that you write automated tests. In fact, don&rsquo;t tell them anything about the inners of your work. The more you tell them, the more likely to think that you are wasting time doing things &ldquo;too well&rdquo; if they don&rsquo;t have a good criteria and knowledge about Programming. They care about quality, budget and schedule, but don&rsquo;t realize that good and auto-tested code helps to archive this in the medium and long term. Most of them won&rsquo;t understand that, many times, in order to go from A to B, you need to stop at C for a moment. Comparing this to climbing, is like falling off when rushing, instead of making safe little steps that don&rsquo;t make you step back or die. Closing our eyes won&rsquo;t make the problem disappear and the product won&rsquo;t be perfectly finished on time by the time we pull our heads out of the sand if we don&rsquo;t do things properly.</p>
+<p><a href="/wp-content/uploads/2015/12/ostrichhead6.jpg"><img alt="ostrichhead6" loading="lazy" src="/wp-content/uploads/2015/12/ostrichhead6.jpg"></a></p>
+<p>We developers must do the work that has to be done in order to make a project succeed, and managers must trust us. If they don&rsquo;t, try to convince them converting your reasons into numbers and money, so we all speak in the same language. It this still doesn&rsquo;t work, there is plenty of companies with competent managers screaming for good developers, don&rsquo;t waste your time.</p>
+<h3 id="professionalism">Professionalism<a hidden class="anchor" aria-hidden="true" href="#professionalism">#</a></h3>
+<p>Every time QA finds a bug, a kitten dies and you should feel bad. As human beings, we make mistakes and that&rsquo;s ok, but we must do the best we can to minimize them. When there is a bug, it is our fault and there is no excuse if we didn&rsquo;t try as hard as we could to avoid it.</p>
+<p>Some people believe in filling the room with QA guys to &ldquo;make sure&rdquo; the project has no bugs. When you start a project and don&rsquo;t write tests, the first beta is just a big pile of bugs. You can hire some more QA people, or an army of monkeys if you prefer, and maybe the first release will have some quality, but what comes next? A second (or a third, or put here the number you want) release built on top of a codebase with a lot of technical debt and no confidence for the programmers to fix it or add new features. The project will eventually collapse. We&rsquo;ve seen this in the past with so many projects. Let me insist: <strong>this will happen</strong>. I&rsquo;ve seen medium sized codebases explote because the code was a mess and had no tests at all, so no chance to refactor it safely; and I&rsquo;ve seen larger codebases stay there for long time. The difference? Automated tests and the developer&rsquo;s care. Not having this into account only means one thing: the people responsible just don&rsquo;t care about it, forcing developers or other developers to rush and make the pile bigger. This is totally unprofessional.</p>
+<p>Maybe you are trying to convince yourself saying &ldquo;but I test by hand all my code!&rdquo;. No, you don&rsquo;t. Do you test all the error handling? How can you be sure that your error handling works when an external server fails? Maybe by hardcoding error responses before going to the UI and seeing that nice error message? What if you forget to remove it before shipping? When you make a change around, how do you know that you didn&rsquo;t break it? Do you hardcode errors AGAIN and remove them AGAIN? And what about the multiple variants? Do you test them all every time you change a line of code in that module? And this is only one example, there is plenty of cases that cannot be tested by hand in 30 seconds (and this sounds already expensive to me), so nothing can make sure that it still works when changing the code. Do you want an automated tool to check it for you in seconds or minutes, or are you planning changing careers and becoming a QA tester?</p>
+<h3 id="happiness-and-unicorns">Happiness and unicorns?<a hidden class="anchor" aria-hidden="true" href="#happiness-and-unicorns">#</a></h3>
+<p>Not everything about automated testing is nice, there are also sad stories. Writing automated tests is a discipline that requires years of practice and a lot of will to get acceptibly right. To me, it&rsquo;s even more difficult than writing good production code, as the same principles apply for both but also test code is really easy to be messed up. At some point, some tests can be really coupled to the implementation and make the maintenance difficult. This happens less and less these days to me, as I get more and more experience, but it&rsquo;s quite common in our first steps. You also have to fight with testing frameworks, specially when testing UI, Databases, Network, etc. Don&rsquo;t let this put you off. Did you give up writing production code because it was difficult to do it right on your first months? The same thing applies for test code.</p>
+<h3 id="conclusion">Conclusion<a hidden class="anchor" aria-hidden="true" href="#conclusion">#</a></h3>
+<p>The old days of cowboy programming are getting to the end. Movements like <a href="http://manifesto.softwarecraftsmanship.org/">Software Craftmanship</a> are opening many eyes. Other engineering disciplines use automated testing since decades ago. It&rsquo;s time for software developers to stop being too smarts/braves and do things properly. Untested code will be more difficult to write and extend, and a nightmare to refactor. Previous experiences during the last few decades say that complex products without a good test coverage are sentenced to death, sooner than later.</p>
+<p>Please, stop writing untested code.</p>
+
+
+  </div>
+
+  <footer class="post-footer">
+    <ul class="post-tags">
+    </ul>
+
+<ul class="share-buttons">
+    <li>
+        <a target="_blank" rel="noopener noreferrer" aria-label="share Was it worth writing automated tests? on x"
+            href="https://x.com/intent/tweet/?text=Was%20it%20worth%20writing%20automated%20tests%3f&amp;url=http%3a%2f%2flocalhost%3a33523%2fwas-it-worth-writing-automated-tests%2f&amp;hashtags=">
+            <svg version="1.1" viewBox="0 0 512 512" xml:space="preserve" height="30px" width="30px" fill="currentColor">
+                <path
+                    d="M512 62.554 L 512 449.446 C 512 483.97 483.97 512 449.446 512 L 62.554 512 C 28.03 512 0 483.97 0 449.446 L 0 62.554 C 0 28.03 28.029 0 62.554 0 L 449.446 0 C 483.971 0 512 28.03 512 62.554 Z M 269.951 190.75 L 182.567 75.216 L 56 75.216 L 207.216 272.95 L 63.9 436.783 L 125.266 436.783 L 235.9 310.383 L 332.567 436.783 L 456 436.783 L 298.367 228.367 L 432.367 75.216 L 371.033 75.216 Z M 127.633 110 L 164.101 110 L 383.481 400.065 L 349.5 400.065 Z" />
+            </svg>
+        </a>
+    </li>
+    <li>
+        <a target="_blank" rel="noopener noreferrer" aria-label="share Was it worth writing automated tests? on linkedin"
+            href="https://www.linkedin.com/shareArticle?mini=true&amp;url=http%3a%2f%2flocalhost%3a33523%2fwas-it-worth-writing-automated-tests%2f&amp;title=Was%20it%20worth%20writing%20automated%20tests%3f&amp;summary=Was%20it%20worth%20writing%20automated%20tests%3f&amp;source=http%3a%2f%2flocalhost%3a33523%2fwas-it-worth-writing-automated-tests%2f">
+            <svg version="1.1" viewBox="0 0 512 512" xml:space="preserve" height="30px" width="30px" fill="currentColor">
+                <path
+                    d="M449.446,0c34.525,0 62.554,28.03 62.554,62.554l0,386.892c0,34.524 -28.03,62.554 -62.554,62.554l-386.892,0c-34.524,0 -62.554,-28.03 -62.554,-62.554l0,-386.892c0,-34.524 28.029,-62.554 62.554,-62.554l386.892,0Zm-288.985,423.278l0,-225.717l-75.04,0l0,225.717l75.04,0Zm270.539,0l0,-129.439c0,-69.333 -37.018,-101.586 -86.381,-101.586c-39.804,0 -57.634,21.891 -67.617,37.266l0,-31.958l-75.021,0c0.995,21.181 0,225.717 0,225.717l75.02,0l0,-126.056c0,-6.748 0.486,-13.492 2.474,-18.315c5.414,-13.475 17.767,-27.434 38.494,-27.434c27.135,0 38.007,20.707 38.007,51.037l0,120.768l75.024,0Zm-307.552,-334.556c-25.674,0 -42.448,16.879 -42.448,39.002c0,21.658 16.264,39.002 41.455,39.002l0.484,0c26.165,0 42.452,-17.344 42.452,-39.002c-0.485,-22.092 -16.241,-38.954 -41.943,-39.002Z" />
+            </svg>
+        </a>
+    </li>
+    <li>
+        <a target="_blank" rel="noopener noreferrer" aria-label="share Was it worth writing automated tests? on reddit"
+            href="https://reddit.com/submit?url=http%3a%2f%2flocalhost%3a33523%2fwas-it-worth-writing-automated-tests%2f&title=Was%20it%20worth%20writing%20automated%20tests%3f">
+            <svg version="1.1" viewBox="0 0 512 512" xml:space="preserve" height="30px" width="30px" fill="currentColor">
+                <path
+                    d="M449.446,0c34.525,0 62.554,28.03 62.554,62.554l0,386.892c0,34.524 -28.03,62.554 -62.554,62.554l-386.892,0c-34.524,0 -62.554,-28.03 -62.554,-62.554l0,-386.892c0,-34.524 28.029,-62.554 62.554,-62.554l386.892,0Zm-3.446,265.638c0,-22.964 -18.616,-41.58 -41.58,-41.58c-11.211,0 -21.361,4.457 -28.841,11.666c-28.424,-20.508 -67.586,-33.757 -111.204,-35.278l18.941,-89.121l61.884,13.157c0.756,15.734 13.642,28.29 29.56,28.29c16.407,0 29.706,-13.299 29.706,-29.701c0,-16.403 -13.299,-29.702 -29.706,-29.702c-11.666,0 -21.657,6.792 -26.515,16.578l-69.105,-14.69c-1.922,-0.418 -3.939,-0.042 -5.585,1.036c-1.658,1.073 -2.811,2.761 -3.224,4.686l-21.152,99.438c-44.258,1.228 -84.046,14.494 -112.837,35.232c-7.468,-7.164 -17.589,-11.591 -28.757,-11.591c-22.965,0 -41.585,18.616 -41.585,41.58c0,16.896 10.095,31.41 24.568,37.918c-0.639,4.135 -0.99,8.328 -0.99,12.576c0,63.977 74.469,115.836 166.33,115.836c91.861,0 166.334,-51.859 166.334,-115.836c0,-4.218 -0.347,-8.387 -0.977,-12.493c14.564,-6.47 24.735,-21.034 24.735,-38.001Zm-119.474,108.193c-20.27,20.241 -59.115,21.816 -70.534,21.816c-11.428,0 -50.277,-1.575 -70.522,-21.82c-3.007,-3.008 -3.007,-7.882 0,-10.889c3.003,-2.999 7.882,-3.003 10.885,0c12.777,12.781 40.11,17.317 59.637,17.317c19.522,0 46.86,-4.536 59.657,-17.321c3.016,-2.999 7.886,-2.995 10.885,0.008c3.008,3.011 3.003,7.882 -0.008,10.889Zm-5.23,-48.781c-16.373,0 -29.701,-13.324 -29.701,-29.698c0,-16.381 13.328,-29.714 29.701,-29.714c16.378,0 29.706,13.333 29.706,29.714c0,16.374 -13.328,29.698 -29.706,29.698Zm-160.386,-29.702c0,-16.381 13.328,-29.71 29.714,-29.71c16.369,0 29.689,13.329 29.689,29.71c0,16.373 -13.32,29.693 -29.689,29.693c-16.386,0 -29.714,-13.32 -29.714,-29.693Z" />
+            </svg>
+        </a>
+    </li>
+    <li>
+        <a target="_blank" rel="noopener noreferrer" aria-label="share Was it worth writing automated tests? on facebook"
+            href="https://facebook.com/sharer/sharer.php?u=http%3a%2f%2flocalhost%3a33523%2fwas-it-worth-writing-automated-tests%2f">
+            <svg version="1.1" viewBox="0 0 512 512" xml:space="preserve" height="30px" width="30px" fill="currentColor">
+                <path
+                    d="M449.446,0c34.525,0 62.554,28.03 62.554,62.554l0,386.892c0,34.524 -28.03,62.554 -62.554,62.554l-106.468,0l0,-192.915l66.6,0l12.672,-82.621l-79.272,0l0,-53.617c0,-22.603 11.073,-44.636 46.58,-44.636l36.042,0l0,-70.34c0,0 -32.71,-5.582 -63.982,-5.582c-65.288,0 -107.96,39.569 -107.96,111.204l0,62.971l-72.573,0l0,82.621l72.573,0l0,192.915l-191.104,0c-34.524,0 -62.554,-28.03 -62.554,-62.554l0,-386.892c0,-34.524 28.029,-62.554 62.554,-62.554l386.892,0Z" />
+            </svg>
+        </a>
+    </li>
+    <li>
+        <a target="_blank" rel="noopener noreferrer" aria-label="share Was it worth writing automated tests? on whatsapp"
+            href="https://api.whatsapp.com/send?text=Was%20it%20worth%20writing%20automated%20tests%3f%20-%20http%3a%2f%2flocalhost%3a33523%2fwas-it-worth-writing-automated-tests%2f">
+            <svg version="1.1" viewBox="0 0 512 512" xml:space="preserve" height="30px" width="30px" fill="currentColor">
+                <path
+                    d="M449.446,0c34.525,0 62.554,28.03 62.554,62.554l0,386.892c0,34.524 -28.03,62.554 -62.554,62.554l-386.892,0c-34.524,0 -62.554,-28.03 -62.554,-62.554l0,-386.892c0,-34.524 28.029,-62.554 62.554,-62.554l386.892,0Zm-58.673,127.703c-33.842,-33.881 -78.847,-52.548 -126.798,-52.568c-98.799,0 -179.21,80.405 -179.249,179.234c-0.013,31.593 8.241,62.428 23.927,89.612l-25.429,92.884l95.021,-24.925c26.181,14.28 55.659,21.807 85.658,21.816l0.074,0c98.789,0 179.206,-80.413 179.247,-179.243c0.018,-47.895 -18.61,-92.93 -52.451,-126.81Zm-126.797,275.782l-0.06,0c-26.734,-0.01 -52.954,-7.193 -75.828,-20.767l-5.441,-3.229l-56.386,14.792l15.05,-54.977l-3.542,-5.637c-14.913,-23.72 -22.791,-51.136 -22.779,-79.287c0.033,-82.142 66.867,-148.971 149.046,-148.971c39.793,0.014 77.199,15.531 105.329,43.692c28.128,28.16 43.609,65.592 43.594,105.4c-0.034,82.149 -66.866,148.983 -148.983,148.984Zm81.721,-111.581c-4.479,-2.242 -26.499,-13.075 -30.604,-14.571c-4.105,-1.495 -7.091,-2.241 -10.077,2.241c-2.986,4.483 -11.569,14.572 -14.182,17.562c-2.612,2.988 -5.225,3.364 -9.703,1.12c-4.479,-2.241 -18.91,-6.97 -36.017,-22.23c-13.314,-11.876 -22.304,-26.542 -24.916,-31.026c-2.612,-4.484 -0.279,-6.908 1.963,-9.14c2.016,-2.007 4.48,-5.232 6.719,-7.847c2.24,-2.615 2.986,-4.484 4.479,-7.472c1.493,-2.99 0.747,-5.604 -0.374,-7.846c-1.119,-2.241 -10.077,-24.288 -13.809,-33.256c-3.635,-8.733 -7.327,-7.55 -10.077,-7.688c-2.609,-0.13 -5.598,-0.158 -8.583,-0.158c-2.986,0 -7.839,1.121 -11.944,5.604c-4.105,4.484 -15.675,15.32 -15.675,37.364c0,22.046 16.048,43.342 18.287,46.332c2.24,2.99 31.582,48.227 76.511,67.627c10.685,4.615 19.028,7.371 25.533,9.434c10.728,3.41 20.492,2.929 28.209,1.775c8.605,-1.285 26.499,-10.833 30.231,-21.295c3.732,-10.464 3.732,-19.431 2.612,-21.298c-1.119,-1.869 -4.105,-2.99 -8.583,-5.232Z" />
+            </svg>
+        </a>
+    </li>
+    <li>
+        <a target="_blank" rel="noopener noreferrer" aria-label="share Was it worth writing automated tests? on telegram"
+            href="https://telegram.me/share/url?text=Was%20it%20worth%20writing%20automated%20tests%3f&amp;url=http%3a%2f%2flocalhost%3a33523%2fwas-it-worth-writing-automated-tests%2f">
+            <svg version="1.1" xml:space="preserve" viewBox="2 2 28 28" height="30px" width="30px" fill="currentColor">
+                <path
+                    d="M26.49,29.86H5.5a3.37,3.37,0,0,1-2.47-1,3.35,3.35,0,0,1-1-2.47V5.48A3.36,3.36,0,0,1,3,3,3.37,3.37,0,0,1,5.5,2h21A3.38,3.38,0,0,1,29,3a3.36,3.36,0,0,1,1,2.46V26.37a3.35,3.35,0,0,1-1,2.47A3.38,3.38,0,0,1,26.49,29.86Zm-5.38-6.71a.79.79,0,0,0,.85-.66L24.73,9.24a.55.55,0,0,0-.18-.46.62.62,0,0,0-.41-.17q-.08,0-16.53,6.11a.59.59,0,0,0-.41.59.57.57,0,0,0,.43.52l4,1.24,1.61,4.83a.62.62,0,0,0,.63.43.56.56,0,0,0,.4-.17L16.54,20l4.09,3A.9.9,0,0,0,21.11,23.15ZM13.8,20.71l-1.21-4q8.72-5.55,8.78-5.55c.15,0,.23,0,.23.16a.18.18,0,0,1,0,.06s-2.51,2.3-7.52,6.8Z" />
+            </svg>
+        </a>
+    </li>
+    <li>
+        <a target="_blank" rel="noopener noreferrer" aria-label="share Was it worth writing automated tests? on ycombinator"
+            href="https://news.ycombinator.com/submitlink?t=Was%20it%20worth%20writing%20automated%20tests%3f&u=http%3a%2f%2flocalhost%3a33523%2fwas-it-worth-writing-automated-tests%2f">
+            <svg version="1.1" xml:space="preserve" width="30px" height="30px" viewBox="0 0 512 512" fill="currentColor"
+                xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape">
+                <path
+                    d="M449.446 0C483.971 0 512 28.03 512 62.554L512 449.446C512 483.97 483.97 512 449.446 512L62.554 512C28.03 512 0 483.97 0 449.446L0 62.554C0 28.03 28.029 0 62.554 0L449.446 0ZM183.8767 87.9921H121.8427L230.6673 292.4508V424.0079H281.3328V292.4508L390.1575 87.9921H328.1233L256 238.2489z" />
+            </svg>
+        </a>
+    </li>
+</ul>
+
+  </footer>
+</article>
+    </main>
+    
+<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
+        <path d="M12 6H0l6-6z" />
+    </svg>
+</a>
+
+<script>
+    let menu = document.getElementById('menu');
+    if (menu) {
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
+        }
+        
+        menu.onscroll = function () {
+            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        }
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+            var id = this.getAttribute("href").substr(1);
+            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                    behavior: "smooth"
+                });
+            } else {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+            }
+            if (id === "top") {
+                history.replaceState(null, null, " ");
+            } else {
+                history.pushState(null, null, `#${id}`);
+            }
+        });
+    });
+
+</script>
+<script>
+    var mybutton = document.getElementById("top-link");
+    window.onscroll = function () {
+        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
+            mybutton.style.visibility = "visible";
+            mybutton.style.opacity = "1";
+        } else {
+            mybutton.style.visibility = "hidden";
+            mybutton.style.opacity = "0";
+        }
+    };
+
+</script>
+<script>
+    document.querySelectorAll('pre > code').forEach((codeblock) => {
+        const container = codeblock.parentNode.parentNode;
+
+        const copybutton = document.createElement('button');
+        copybutton.classList.add('copy-code');
+        copybutton.innerHTML = 'copy';
+
+        function copyingDone() {
+            copybutton.innerHTML = 'copied!';
+            setTimeout(() => {
+                copybutton.innerHTML = 'copy';
+            }, 2000);
+        }
+
+        copybutton.addEventListener('click', (cb) => {
+            if ('clipboard' in navigator) {
+                navigator.clipboard.writeText(codeblock.textContent);
+                copyingDone();
+                return;
+            }
+
+            const range = document.createRange();
+            range.selectNodeContents(codeblock);
+            const selection = window.getSelection();
+            selection.removeAllRanges();
+            selection.addRange(range);
+            try {
+                document.execCommand('copy');
+                copyingDone();
+            } catch (e) { };
+            selection.removeRange(range);
+        });
+
+        if (container.classList.contains("highlight")) {
+            container.appendChild(copybutton);
+        } else if (container.parentNode.firstChild == container) {
+            
+        } else if (codeblock.parentNode.parentNode.parentNode.parentNode.parentNode.nodeName == "TABLE") {
+            
+            codeblock.parentNode.parentNode.parentNode.parentNode.parentNode.appendChild(copybutton);
+        } else {
+            
+            codeblock.parentNode.appendChild(copybutton);
+        }
+    });
+</script>
+</body>
+
+</html>

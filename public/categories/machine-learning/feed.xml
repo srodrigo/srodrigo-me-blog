@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Machine-Learning on The Programming Corner</title>
+    <link>http://localhost:33523/categories/machine-learning/</link>
+    <description>Recent content in Machine-Learning on The Programming Corner</description>
+    <generator>Hugo</generator>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 21 Nov 2017 09:48:26 +0000</lastBuildDate>
+    <atom:link href="http://localhost:33523/categories/machine-learning/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Falling into Machine Learning</title>
+      <link>http://localhost:33523/falling-into-machine-learning/</link>
+      <pubDate>Tue, 21 Nov 2017 09:48:26 +0000</pubDate>
+       <guid isPermaLink="false">http://srodrigo.me/?p=250</guid> 
+      <description>&lt;p&gt;Recently, I rediscovered my passion for Mathematics and Artificial Intelligence, which I used to hate during my degree in Computer Sciences. Lately, I’ve been focused on Software Design, Automated Testing, Microservices, and Functional Programming. I also love learning new programming languages, so I’ve been wondering whether to go deeper into Golang, Scala or Python. But, in the end, all of them are tools; tools for building what kind of things? In my case, my day-to-day job consists in building and maintaining Microservices, as a full-stack developer. I like it, it’s challenging and you need to have many different skills. But, at some point, I started to look for something completely different to learn in my spare time.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
